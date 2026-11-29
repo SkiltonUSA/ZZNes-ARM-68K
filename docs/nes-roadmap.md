@@ -34,3 +34,7 @@ See [audio synthesis](audio-synthesis.md), [legacy states](audio-states.md) and
 [AX tests](ax-audio.md) for completed work and remaining limits.
 
 [Historical retained-player audio checks](audio-release-check.md).
+
+[Extended audio delivery checks](validation/audio-long/README.md) compare two
+18,000-frame runs of the unchanged production player, with and without bridge
+polling. These are delivery/lifecycle checks; listening remains pending.

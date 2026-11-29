@@ -1,0 +1,39 @@
+[
+  {
+    "core": "nes",
+    "frames": 18000,
+    "windowed": 1,
+    "resume": 1,
+    "binary_sha256": "182fed3c5311e1ab6304360fc33b18d4bd5e6c59d9742fcbdd07f9c28827bdff",
+    "pass": true,
+    "starvations": 5,
+    "silence_queued": 55,
+    "elapsed_us": 301851693,
+    "core_total_us": 178279409,
+    "error": 0,
+    "case": "polled",
+    "game": "Castlevania III from a legacy HQ synthesis save, 1\u00d7 320\u00d7240 window",
+    "pcm_queued": 9584217,
+    "pcm_submitted": 9584217,
+    "pcm_completed": 9584217
+  },
+  {
+    "core": "nes",
+    "frames": 18000,
+    "windowed": 1,
+    "resume": 1,
+    "binary_sha256": "182fed3c5311e1ab6304360fc33b18d4bd5e6c59d9742fcbdd07f9c28827bdff",
+    "pass": true,
+    "no_bridge_requests_first_seconds": 330,
+    "starvations": 0,
+    "silence_queued": 52,
+    "elapsed_us": 301675489,
+    "core_total_us": 178591249,
+    "error": 0,
+    "case": "quiet",
+    "game": "Castlevania III from a legacy HQ synthesis save, 1\u00d7 320\u00d7240 window",
+    "pcm_queued": 9584217,
+    "pcm_submitted": 9584217,
+    "pcm_completed": 9584217
+  }
+]
