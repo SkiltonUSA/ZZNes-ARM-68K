@@ -103,7 +103,7 @@ The About page contains credits and a scrolling change list.
 
 ## Defaults and scaling
 
-New libraries default to fullscreen with Soft scanlines. Existing saved choices
+New libraries default to fullscreen with Classic scanlines. Existing saved choices
 remain in effect. F7 changes the running session; the launcher retains your
 saved default. Sharp pixels uses nearest-neighbour scaling. Smooth scrolling
 blends adjacent horizontal pixels, softening edges at additional presentation

@@ -52,13 +52,13 @@ The six remaining files expose concrete integration work:
 Before enabling the remaining boards, replace the current 128 KiB mapper arena,
 64-entry state registration table and 120 KiB state envelope with a measured,
 bounded layout and versioned state format. Audit mapper allocation failure paths:
-many upstream initializers assume allocation succeeds. The current 4 MiB Core1
-allocation and fixed control/MMU regions must not be enlarged by guessing at
+many upstream initializers assume allocation succeeds. The historical 4 MiB Core1
+allocation (the current release allocates 48 MiB) and fixed control/MMU regions must not be enlarged by guessing at
 free ZZ9000 memory. Continue to allocate through Exec and verify mappings.
 
 Version 0.8.11 integrates battery persistence for supported mapper 1/4/5 boards.
 Version 0.8.12 adds bounded NES 2.0/UNIF and mapper IDs 7/11/66; trainer
-handling is retained. This does not enable
+handling is retained. Version 0.8.13 adds bounded mapper 34/71 and BNROM/NINA UNIF boards. This does not enable
 the remaining imported boards. [Battery limits](battery-saves.md). Existing save files must remain intact
 when the new state implementation is introduced. Region, submapper and board
 wiring must be passed into the mapper, not inferred from its numeric ID alone.

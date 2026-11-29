@@ -1,10 +1,14 @@
 """Compare real A9 conversion with an independent scalar host reference."""
 import importlib.util,struct,subprocess
 from pathlib import Path
+import argparse
+parser=argparse.ArgumentParser(description=__doc__)
+parser.add_argument("--build",type=Path,default=Path(__file__).resolve().parents[1]/".context/ax-release-build")
+build=parser.parse_args().build.resolve()
 from unicorn.arm_const import *
 r=Path(__file__).resolve().parents[1];o=r/'.context/columns-model';o.mkdir(parents=True,exist_ok=True)
 spec=importlib.util.spec_from_file_location('engine',r/'tests/amiga/emulator/check_current_arm.py');m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m);m.block=0x3000000
-spec=importlib.util.spec_from_file_location('pack',r/'.context/ax-release-build/core/elf.py');pack=importlib.util.module_from_spec(spec);spec.loader.exec_module(pack);m.unpack=pack.unpack
+spec=importlib.util.spec_from_file_location('pack',build/'core/elf.py');pack=importlib.util.module_from_spec(spec);spec.loader.exec_module(pack);m.unpack=pack.unpack
 c=r'''#include <cstdio>
 #include <cstdlib>
 #include <stdint.h>
@@ -12,10 +16,10 @@ c=r'''#include <cstdio>
 #include "view.h"
 int main(int argc,char**argv){if(argc!=2)return 1;unsigned opt=atoi(argv[1]);uint16_t src[256*240];for(unsigned i=0;i<256*240;i++)src[i]=(i*17+i/256*137)&511;for(unsigned y=0;y<240;y++)for(unsigned x=0;x<320;x++){uint32_t c=fv_color(src+y*256,x,y,opt);unsigned char p[4]={(unsigned char)c,(unsigned char)(c>>8),(unsigned char)(c>>16),(unsigned char)(c>>24)};fwrite(p,1,4,stdout);}return 0;}
 '''
-(o/'reference.cpp').write_text(c);subprocess.run(['/usr/bin/clang++','-O2','-std=c++14','-iquote'+str(r/'.context/ax-release-build/player'),str(o/'reference.cpp'),'-o',str(o/'reference')],check=True)
+(o/'reference.cpp').write_text(c);subprocess.run(['/usr/bin/clang++','-O2','-std=c++14','-iquote'+str(build/'player'),str(o/'reference.cpp'),'-o',str(o/'reference')],check=True)
 m.raw=struct.pack('<61440H',*[(i*17+i//256*137)&511 for i in range(61440)])
 for base in (0x12000040,0x150020c0):
- u,call,addr,mapping,l1,counts=m.engine(r/'.context/ax-release-build/player/fceux.elf',base);cmd=base+m.control+0x800
+ u,call,addr,mapping,l1,counts=m.engine(build/'player/fceux.elf',base);cmd=base+m.control+0x800
  for opt in (0,256,512,513,592,522):
   reference=subprocess.check_output([str(o/'reference'),str(opt)])
   for fmt in (3,4):

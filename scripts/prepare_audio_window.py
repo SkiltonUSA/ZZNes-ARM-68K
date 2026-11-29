@@ -23,6 +23,7 @@ def prepare(stage,lib,snes):
  source=Path(__file__).resolve().parents[1]/'development/audio-window-20261029'
  for f in ('window_scale.h','direct_plan.h'):shutil.copy2(source/f,stage/f)
  prepare_launcher(lib)
+ if not snes:edit(lib/'ui_model.h','m->scanlines=2;','m->scanlines=1;')
  edit(stage/'session.h','fc_windowed>1','fc_windowed>3')
  audio=stage/'player_audio.h'
  if not snes:

@@ -32,6 +32,11 @@ int main(int argc,char**argv){unsigned n=0;unsigned char*out=malloc(0xc0210);int
   if error is not None:assert result[0]==error,result
   return source
  for mode in (None,zipfile.ZIP_STORED,zipfile.ZIP_DEFLATED):
+  for board,sub,prg,chr in [('BNROM',2,131072,0),('NINA-001',1,65536,32768),('NINA-002',1,65536,65536)]:
+   h=bytearray(b'NES\x1a'+bytes(12));h[4]=prg//16384;h[5]=chr//8192;h[6]=0x20;h[7]=0x28;h[8]=sub<<4;h[10]=7 if sub==1 else 0;h[11]=0 if chr else 7
+   u=b'UNIF'+struct.pack('<I',7)+bytes(24)+chunk(b'MAPR',board.encode()+b'\0')+chunk(b'PRG0',payload[:prg])
+   if chr:u+=chunk(b'CHR0',payload[:chr])
+   check(u,'extended.unif',bytes(h)+payload[:prg]+payload[:chr],mode)
   check(unif,'board.unif',expected,mode);check(unif,'BOARD.UNF',expected,mode)
   check(split,'split.unif',expected,mode)
   check(expected,'board.nes',expected,mode);check(expected+b' \r\n','board.nes',expected,mode)

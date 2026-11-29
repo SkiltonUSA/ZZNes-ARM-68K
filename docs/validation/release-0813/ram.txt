@@ -1,0 +1,3 @@
+PASS NES 0x12000040 512 live opcode changes and RAM-code state replay; translated blocks 769
+PASS NES 0x150020c0 512 live opcode changes and RAM-code state replay; translated blocks 769
+Fixture SHA256 be413645a5264d06aaa63e1ad77690f0a9c07372b37ead031ab1428c89d18670

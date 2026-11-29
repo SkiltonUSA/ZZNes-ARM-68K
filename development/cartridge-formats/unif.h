@@ -25,7 +25,8 @@ static int fc_unif_import(const uint8_t *p,unsigned n,uint8_t *out,unsigned cap,
   {"NROM",0,0,32768,8192,0},{"NROM-128",0,0,16384,8192,16384},{"NROM-256",0,0,32768,8192,32768},
   {"UNROM",2,2,131072,0,0},{"UOROM",2,2,262144,0,0},{"CNROM",3,2,32768,32768,0},
   {"ANROM",7,1,131072,0,0},{"AOROM",7,2,262144,0,0},{"AMROM",7,2,131072,0,0},
-  {"GNROM",66,0,131072,32768,0},{"MHROM",66,0,65536,16384,0}
+  {"GNROM",66,0,131072,32768,0},{"MHROM",66,0,65536,16384,0},
+  {"BNROM",34,2,262144,0,0},{"NINA-001",34,1,65536,65536,0},{"NINA-002",34,1,65536,65536,0}
  };
  *used=0;if(!p||!out||n<32||memcmp(p,"UNIF",4))return 0;
  unsigned revision=fc_unif_u32(p+4);if(revision<1||revision>7)return 0;
@@ -62,6 +63,7 @@ static int fc_unif_import(const uint8_t *p,unsigned n,uint8_t *out,unsigned cap,
  if((b->chr_max&&!cs)||ps%16384||cs%8192||cap<16||ps>cap-16||cs>cap-16-ps)return 0;
  memset(out,0,16);memcpy(out,"NES\032",4);out[4]=ps/16384;out[5]=cs/8192;
  out[6]=(b->mapper<<4)|mirror;out[7]=(b->mapper&240)|8;out[8]=b->sub<<4;out[11]=cs?0:7;out[12]=timing;
+ if(b->mapper==34&&b->sub==1)out[10]=7;
  unsigned at=16;for(unsigned k=0;k<2;k++)for(unsigned i=0;i<16;i++)if(parts[k].present&(1u<<i)){
   memcpy(out+at,parts[k].data[i],parts[k].size[i]);at+=parts[k].size[i];
  }

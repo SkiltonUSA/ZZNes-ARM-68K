@@ -1,0 +1,10 @@
+{
+  "r2_player_sha256": "a602a729a9a4b3d7d8d998c87225120685130aba8fbbe8053007d1147de2af13",
+  "final_player_sha256": "ba74c5485b30c33ec9ed82ad3afef3d4d24b8f3a5d5cf7af898ca4a6bbf9b82a",
+  "changed_staged_inputs": [
+    "core/71.cpp",
+    "player/zz_payload.h"
+  ],
+  "unchanged_staged_inputs": 226,
+  "reason": "Explicit Fire Hawk submapper mirroring decode at $8000-$8FFF; legacy behavior retained."
+}

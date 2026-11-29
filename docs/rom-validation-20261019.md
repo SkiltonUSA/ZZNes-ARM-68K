@@ -1,5 +1,11 @@
 # ZZNES ROM validation — 19 October 2026
 
+Historical 0.7.4 audit. The five import rejections below are resolved: the current
+launcher normalizes the four Rockman trailers, and 0.8.13 accepts the exact MJR
+header. All 27 files now pass 600-frame physical runs; this does not upgrade the
+old menu-only observations into gameplay verification.
+[Current results and build identity](validation/release-0813/README.md).
+
 Directory: `SD032G:Emulator/ZZNES/ROMs`. Installed player: ZZFceux-ui 0.7.4-dev, MD5 `1231265568124fa17f7ce5ec62344333`.
 
 ## Result
@@ -15,7 +21,7 @@ The audit took approximately one hour including inventory, native checks, physic
 
 All 27 files were inventoried and attempted on the physical A4000TX/ZZ9000. This collection contains 26 games and one controller diagnostic. All matched their local source copies by MD5; this checks transfer integrity, not authenticity against a canonical ROM database.
 
-The current core accepted 22 original files. Each passed a native 3,600-frame run and a deterministic 30-frame save/load replay comparing video and audio. Tests used AddressSanitizer and selected UndefinedBehaviorSanitizer checks (legacy array-bounds and pointer-overflow checks excluded). Native execution is not evidence of hardware compatibility.
+The tested 0.7.4 core accepted 22 original files. Each passed a native 3,600-frame run and a deterministic 30-frame save/load replay comparing video and audio. Tests used AddressSanitizer and selected UndefinedBehaviorSanitizer checks (legacy array-bounds and pointer-overflow checks excluded). Native execution is not evidence of hardware compatibility.
 
 Every original was also launched using an isolated session on the Amiga. Accepted files returned success; the five rejected files returned 20. All 27 logged zero register mismatches, a clean cache witness and release of owned memory. Rejected-file cleanup is distinct from successful emulation. Longer follow-ups checked introductions and menus where required.
 

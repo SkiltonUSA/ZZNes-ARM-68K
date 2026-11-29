@@ -1,15 +1,16 @@
-# ZZNES — 0.8.12 Beta
+# ZZNES — 0.8.13 Beta
 
 <!-- current-release -->
 
 [Remaining work and validation limits](docs/nes-roadmap.md). Historical results retain their tested build labels.
 
-## Current release — 0.8.12 Beta
+## Current release — 0.8.13 Beta
 
-[Download the AmiPkg installer](https://github.com/SkiltonUSA/ZZNes-ARM-68K/releases/tag/v0.8.12-beta) · [Changes and installation](docs/release-notes.md)
+[Download the AmiPkg installer](https://github.com/SkiltonUSA/ZZNes-ARM-68K/releases/tag/v0.8.13-beta) · [Changes and installation](docs/release-notes.md)
 
 - Bounded NES 2.0 and UNIF import, including ZIPs; originals are preserved. [Cartridge formats](docs/cartridge-formats.md).
-- AxROM (7), Color Dreams (11) and GxROM (66) added.
+- Add BNROM/NINA-001/002 (34) and Camerica (71), with explicit board selection and bank/state checks.
+- Recognize the exact legacy MJR header tag used by the supplied Lolo 3 ROM.
 - Battery saves for supported MMC1, MMC3 and MMC5 cartridges, with backup recovery. [Save-file guide](docs/battery-saves.md).
 - iNES trainers and legacy save-state compatibility retained.
 - **Settings → ZZOverclock:** 666.7 MHz or experimental 800 MHz, with Apply and Refresh.
@@ -18,7 +19,7 @@
 - Archives include the main README as `readme.txt`, plus `about.txt` and `licence.txt`.
 - Launcher and release use the same version number. No automatic clock change or firmware installation.
 
-[Release validation and limits](validation/cartridge-candidate/README.md).
+[Release validation and limits](docs/validation/release-0813/README.md).
 
 <img src="docs/screenshots/logo.png" width="160" alt="ZZNES logo">
 
@@ -29,13 +30,13 @@ files, controls, display coordination and batched AHI audio.
 
 This beta needs **48 MiB of allocatable ZZ9000 RAM**, plus display and AmigaOS memory.
 
-**[Download 0.8.12 Beta — AmiPkg installer](https://github.com/SkiltonUSA/ZZNes-ARM-68K/releases/tag/v0.8.12-beta)** ·
+**[Download 0.8.13 Beta — AmiPkg installer](https://github.com/SkiltonUSA/ZZNes-ARM-68K/releases/tag/v0.8.13-beta)** ·
 [Installation](docs/package-manager.md) · [User guide](docs/current-guide.md) ·
 [Changes](CHANGELOG.md) · [Interface gallery](docs/current-interface.md)
 
 **Retained audio improvements:** corrected audio transfer, faster high-quality synthesis and compatible save states. [Sound fix and measurements](docs/audio-synthesis.md).
 
-Published app version: **0.8.12-dev**.
+Published app version: **0.8.13-dev**.
 
 **0.8.8 Beta** fixes stale PCM samples that caused instrument distortion. New games use high-quality audio; existing saves retain their original synthesis mode. [Save compatibility](docs/audio-states.md).
 
@@ -84,7 +85,7 @@ headroom, not a playback-FPS increase. [Method, results and limits](docs/audio-s
 | Audio | 32 kHz mono; HQ synthesis for new games, legacy synthesis for old saves; selectable AHI/Paula/ZZ9000AX output |
 | Display | Picasso96 fullscreen or Workbench window; optional scaling, borders and FPS |
 | Scanlines | Fullscreen FPGA Classic / Soft / Gradient; windowed ARM Soft |
-| Enabled mappers | 0, 1, 2, 3, 4, 5, 7, 11, 66, 78, 90 within the [cartridge limits](docs/cartridge-formats.md) |
+| Enabled mappers | 0, 1, 2, 3, 4, 5, 7, 11, 34, 66, 71, 78, 90 within the [cartridge limits](docs/cartridge-formats.md) |
 
 ## Requirements
 
@@ -99,7 +100,7 @@ TF4060/68060 and AmigaOS 3.2.3; 68030 performance has not been measured.
 
 ## Installation
 
-Choose **`ZZNES-0.8.12-dev-amipkg.lha`** for the offline installer. It contains
+Choose **`ZZNES-0.8.13-dev-amipkg.lha`** for the offline installer. It contains
 the matched launcher and player, licences and scanline tools; ROMs and Amiga
 system libraries are not included.
 
@@ -110,7 +111,7 @@ adds missing Xanxi scanline tools. Existing settings, ROMs and saves are preserv
 
 ## Scanlines
 
-**Soft scanlines and fullscreen are enabled by default.**
+**Classic scanlines and fullscreen are enabled for fresh settings.** Existing preferences are preserved; windowed mode uses Soft software filtering.
 
 Fullscreen uses **[Xanxi’s FPGA scanline interface and tools](https://github.com/Xanxi-Amiga/zz9000-scanlines)**;
 a Workbench window uses **our ARM Soft software routine**, shared with ZZDosBox.
@@ -162,7 +163,7 @@ measurements of this release. [Measurements](docs/current-development.md) ·
 ## Compatibility
 
 The current player accepts bounded iNES/NES 2.0 cartridges using mapper IDs
-**0, 1, 2, 3, 4, 5, 7, 11, 66, 78 and 90**, subject to board-specific limits.
+**0, 1, 2, 3, 4, 5, 7, 11, 34, 66, 71, 78 and 90**, subject to board-specific limits.
 The launcher also imports selected UNIF boards from plain files or ZIPs.
 NES 2.0 region, RAM and supported submapper fields are interpreted explicitly;
 unknown boards and unsupported layouts are refused.
@@ -203,7 +204,7 @@ unexplained.
 
 [AHI and bitmap-lock profiling](docs/host-service-profiling.md) led to the per-app AX backend below. Four-frame batching showed no FPS gain; the three-frame default stays.
 
-[Per-app ZZ9000AX audio tests](docs/ax-audio.md) measured **3.2% higher FPS for NES / 4.6% for SNES** in matched short runs. These are experimental, game-specific results. Normal builds follow configured AHI unit 0 so installing an AX driver does not redirect sound.
+[Per-app ZZ9000AX audio tests](docs/ax-audio.md) measured **3.2% higher FPS for NES / 4.6% for SNES** in matched short runs. These are historical, game-specific results. Current Sound settings select Paula, configured AHI or explicit AX; installing an AX driver does not redirect sound.
 
 [NES ROM padding compatibility](docs/rom-padding.md): automatic whitespace-trailer handling for plain NES files and ZIPs; originals are preserved.
 

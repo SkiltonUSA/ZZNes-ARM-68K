@@ -1,0 +1,2 @@
+ROM_ZIP_INCLUDE=development/borders-20261016/source/zip python3 tests/amiga/emulator/zip/test.py
+PASS 40 ZIP/plain cases under ASan/UBSan; output guards, exact bytes, CRC, bounds and rejection paths

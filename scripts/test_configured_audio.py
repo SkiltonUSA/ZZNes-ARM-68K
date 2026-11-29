@@ -2,11 +2,15 @@
 Not proof of physical playback or audible quality. Build --release-ax first.
 """
 from pathlib import Path
+import argparse
+parser=argparse.ArgumentParser(description=__doc__)
+parser.add_argument("--build",type=Path,default=Path(__file__).resolve().parents[1]/".context/ax-release-build")
+build=parser.parse_args().build.resolve()
 import subprocess
 root=Path(__file__).resolve().parents[1]
 name, stereo = root.name, False
 r=root;o=root/'.context/configured-audio-test';o.mkdir(parents=True,exist_ok=True)
-audio=(r/'.context/ax-release-build/player/player_audio.h').read_text().split('static void player_audio_close')[0]
+audio=(build/'player/player_audio.h').read_text().split('static void player_audio_close')[0]
 audio=audio.replace('#include \"ax_worker.h\"','')
 audio=audio.replace('#include <dos/dostags.h>','').replace('profile_send_io(','SendIO(').replace('profile_wait_io(','WaitIO(')
 (o/'audio-worker-under-test.h').write_text('static unsigned fc_frame_us=16689;\n'+audio)

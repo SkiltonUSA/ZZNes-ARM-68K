@@ -46,8 +46,10 @@ save buffer, with host cache synchronization. Fresh cartridges retain initialize
 mapper RAM. After importing an existing save, trainer bytes are reapplied to match
 FCEUX's battery-load-before-power/trainer ordering.
 
-MMC1/MMC3 fixtures exercise 8 KiB and MMC5 exercises 32 KiB. Single-region mapper
-variants are selected by the pinned core; multiple persistent regions are refused.
+MMC1/MMC3 fixtures exercise 8 KiB and MMC5 exercises 32 KiB. Version 0.8.13
+also tests representative CRC-selected MMC1/MMC5 working-RAM and battery-region
+variants, with explicit NES 2.0 overrides. [Coverage](discrete-boards.md).
+Multiple persistent regions remain refused.
 Audio synthesis, guest CPU timing and the save-state schema are unchanged.
 
 [Tests and build identities](validation/battery-save/README.md).

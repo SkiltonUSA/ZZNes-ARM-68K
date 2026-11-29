@@ -1,25 +1,29 @@
 {
-  "package_version": "0.8.12-dev",
-  "application_version": "0.8.12-dev",
-  "base_installer_sha256": "79bfa17bb7a1eec1367c45aba731f349c3e5137d1178d9ac68acd68575a9d5c3",
+  "package_version": "0.8.13-dev",
+  "application_version": "0.8.13-dev",
+  "base_installer_sha256": "9236befbaefd1985be0143aeff120834416f7b72cdf442d468a82a56680a5000",
   "replacements": {
     "zznes": {
-      "ZZNES/ZZNES": "db6ce2ea64e00bf43064edfd4640d8d1d9e81fc97358c3c0023d1f3b5eece519",
+      "ZZNES/ZZNES": "e352d8a96a089a855ba7bb8a0432fe75526c61a17aaad1ffb249a1372127c770",
+      "ZZNES/ZZFceux-ui": "ba74c5485b30c33ec9ed82ad3afef3d4d24b8f3a5d5cf7af898ca4a6bbf9b82a",
       "ZZNES/ZZClock": "b0ab72855e3e1aa9e5a9cf072ff3f7e2892b70f4b2b7193f000ff26381edf4d0",
-      "ZZNES/ZZFceux-ui": "182fed3c5311e1ab6304360fc33b18d4bd5e6c59d9742fcbdd07f9c28827bdff",
-      "ZZNES/README.md": "37b9551d938302bc8c49b13f1766e38c88c894110cd468f6a8ae11f5f793c48f",
-      "ZZNES/ReadMe.txt": "37b9551d938302bc8c49b13f1766e38c88c894110cd468f6a8ae11f5f793c48f",
-      "ZZNES/CHANGELOG.md": "981b9d7427aac1b8514ca652540f60c456abdde2731ea6bf5469c196032702aa",
-      "ZZNES/Changes.md": "981b9d7427aac1b8514ca652540f60c456abdde2731ea6bf5469c196032702aa",
-      "ZZNES/Release-notes.md": "14a2ba0157afa9ddc9b0ec73a0c084e026f34810eeee12511dba41b761085f6d",
-      "ZZNES/Battery-saves.md": "eac1227eb7520e0baf249ef5713f0b433a46d47d117eaaa6594122ecbf630ca3",
-      "ZZNES/Cartridge-formats.md": "09b21c88fea44639ab99aae9306b5bd9f603ef3087568a1514d1967e2fd2d779",
-      "ZZNES/Version.txt": "350a42bf159f7909dbb9c6c0dcd10cebf7e8667e87c59053950e7d1cb891a238"
+      "ZZNES/README.md": "3fe771341bf131c15ab18c075eeaeed8668b1faa99784b2c98e216ffbc2f2297",
+      "ZZNES/ReadMe.txt": "3fe771341bf131c15ab18c075eeaeed8668b1faa99784b2c98e216ffbc2f2297",
+      "ZZNES/CHANGELOG.md": "5587365796ff10a1f1372125e785fb95acc0cf5069069f6792495b6c56a64418",
+      "ZZNES/Changes.md": "5587365796ff10a1f1372125e785fb95acc0cf5069069f6792495b6c56a64418",
+      "ZZNES/Release-notes.md": "8dfb1d418ddd7d0d4caf0abc821e59baf88cdb1466d14216ad2db5ba8d058ec2",
+      "ZZNES/Battery-saves.md": "be13d4c9ab6a1e2bd5a6ecd8b9e42373bee310c5112f974cfea6fc38da0ef3d3",
+      "ZZNES/Cartridge-formats.md": "989a961cc1d97ba7edbbc1b501dc8194a900716b6468af9e4554659ccf355a9b",
+      "ZZNES/Discrete-boards.md": "0f25520517fc7edf883e90eb1415a155ab76683aaa58b7f7313058dbfb7a9e71",
+      "ZZNES/Version.txt": "0c772b59b6209445d48c192abd0791e2f6cf8f6139c9c12f73ac98a047089772"
     }
   },
-  "player_policy": "Launcher and ARM/68k players rebuilt together; recorded candidate identities.",
-  "launcher_sha256": "db6ce2ea64e00bf43064edfd4640d8d1d9e81fc97358c3c0023d1f3b5eece519",
-  "release_tag": "v0.8.12-beta",
+  "installer_replacements": {
+    "Installer-notes.txt": "4bf18f3692985b620a0506aee14d35d506b35fa2d6acedfcd8206020845ae463"
+  },
+  "player_policy": "Matching launcher and ARM/68k player rebuilt together; isolated release-0.8.13-r3 build.",
+  "launcher_sha256": "e352d8a96a089a855ba7bb8a0432fe75526c61a17aaad1ffb249a1372127c770",
+  "release_tag": "v0.8.13-beta",
   "launcher_member": "ZZNES/ZZNES",
   "readme_member": "ZZNES/README.md"
 }

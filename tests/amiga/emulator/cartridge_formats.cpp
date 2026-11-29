@@ -9,10 +9,10 @@
 extern unsigned fc_state_store(uint8*,unsigned);
 extern int fc_state_load(const uint8*,unsigned);
 static std::vector<uint8> image(unsigned id,unsigned sub,unsigned version){
- unsigned prg=id==0||id==3?32768:131072,chr=id==2||id==7?0:32768;if(id==0)chr=8192;
+ unsigned prg=id==0||id==3?32768:id==34?65536:131072,chr=id==2||id==7||id==71?0:32768;if(id==0)chr=8192;
  std::vector<uint8> r(16+prg+chr,0);memcpy(r.data(),"NES\032",4);
  r[4]=prg/16384;r[5]=chr/8192;r[6]=id<<4;r[7]=(id&240)|(version?8:0);
- if(version){r[8]=sub<<4;r[11]=chr?0:7;}
+ if(version){r[8]=sub<<4;r[11]=chr?0:7;if(id==34)r[10]=7;}
  for(unsigned b=0;b<prg/8192;b++)memset(r.data()+16+b*8192,b,8192);
  for(unsigned b=0;b<chr/8192;b++)memset(r.data()+16+prg+b*8192,0x80+b,8192);
  return r;
@@ -21,6 +21,11 @@ static void append(std::vector<uint8>&r,const char*id,const uint8*p,unsigned n){
  r.insert(r.end(),id,id+4);for(unsigned i=0;i<4;i++)r.push_back(n>>(8*i));if(n)r.insert(r.end(),p,p+n);
 }
 static void parser(){
+ auto mjr=image(0,0,0);mjr[13]='M';mjr[14]='J';mjr[15]='R';const auto original=mjr;
+ assert(nes_cartridge(mjr.data(),mjr.size())==0&&mjr==original);
+ mjr[15]='X';assert(nes_cartridge(mjr.data(),mjr.size())<0);
+ mjr=original;mjr[7]=8;assert(nes_cartridge(mjr.data(),mjr.size())<0);
+ mjr=original;mjr[12]=1;assert(nes_cartridge(mjr.data(),mjr.size())<0);
  auto r=image(7,2,1);struct fc_cartridge_info c;
  assert(fc_cartridge_parse(r.data(),r.size(),&c)&&c.mapper==7&&c.submapper==2&&c.vram==8192);
  for(unsigned field: {8u,10u,11u,12u,13u,14u,15u}){auto bad=r;bad[field]=255;assert(nes_cartridge(bad.data(),bad.size())<0);}
@@ -63,7 +68,7 @@ static void trainer_guest(unsigned id,unsigned version){
  const uint8 trainer_code[]={0xa9,0x6d,0x85,3,0x60};
  memcpy(r.data()+16,trainer_code,sizeof trainer_code);
  const uint8 code[]={0x78,0xd8,0xa2,0xff,0x9a,0x20,0,0x70,0x4c,8,0x80};
- for(unsigned bank=0;bank<4;bank++){
+ for(unsigned bank=0;bank<r[4]/2;bank++){
   unsigned offset=528+bank*32768;memcpy(r.data()+offset,code,sizeof code);
   for(unsigned v=0x7ffa;v<=0x7ffe;v+=2){r[offset+v]=0;r[offset+v+1]=0x80;}
  }

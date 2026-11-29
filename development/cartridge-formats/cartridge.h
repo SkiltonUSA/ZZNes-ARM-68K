@@ -19,6 +19,12 @@ static inline uint32_t fc_rom_size(unsigned low,unsigned high,unsigned unit){
 static inline int fc_cartridge_parse(const uint8_t*r,uint32_t n,struct fc_cartridge_info*c){
  uint8_t clean[16];
  if(fc_diskdude(r,n)){for(unsigned i=0;i<16;i++)clean[i]=i<7?r[i]:0;r=clean;}
+ /* Exact legacy MJR tag, as found in the supplied Lolo 3 image. Do not
+  * discard arbitrary reserved data or reinterpret NES 2.0 fields. */
+ else if(r&&n>=16&&!(r[7]&12)&&!r[8]&&r[9]<=1&&!r[10]&&!r[11]&&!r[12]&&
+         r[13]=='M'&&r[14]=='J'&&r[15]=='R'){
+  for(unsigned i=0;i<16;i++)clean[i]=i<13?r[i]:0;r=clean;
+ }
  if(!r||n<16||r[0]!='N'||r[1]!='E'||r[2]!='S'||r[3]!=26)return 0;
  struct fc_cartridge_info v={0};v.nes2=(r[7]&12)==8;v.mapper=(r[6]>>4)|(r[7]&240);
  v.battery=!!(r[6]&2);v.mirror=r[6]&1;v.payload=16+((r[6]&4)?512:0);
@@ -34,24 +40,28 @@ static inline int fc_cartridge_parse(const uint8_t*r,uint32_t n,struct fc_cartri
   v.prg=r[4]*16384u;v.chr=r[5]*8192u;v.vram=v.chr?0:8192;v.timing=r[9]&1;
  }
  unsigned id=v.mapper;
- if(id!=0&&id!=1&&id!=2&&id!=3&&id!=4&&id!=5&&id!=7&&id!=11&&id!=66&&id!=78&&id!=90)return 0;
+ if(id!=0&&id!=1&&id!=2&&id!=3&&id!=4&&id!=5&&id!=7&&id!=11&&id!=34&&id!=66&&id!=71&&id!=78&&id!=90)return 0;
+ unsigned nina=id==34&&(v.nes2&&v.submapper?v.submapper==1:v.chr>8192);
  if(!v.prg||v.prg>524288||v.chr>262144||v.prg<16384||(v.prg&(v.prg-1))||(v.chr&&(v.chr<8192||(v.chr&(v.chr-1)))))return 0;
  if(n!=v.payload+v.prg+v.chr)return 0;
  if(v.battery&&id!=1&&id!=4&&id!=5)return 0;
  if((r[6]&8)&&id!=78)return 0;
  if(v.nes2){
   if(r[6]&8)return 0;
-  if(id==2||id==3||id==7||id==11){if(v.submapper>2)return 0;}
+  if(id==2||id==3||id==7||id==11||id==34){if(v.submapper>2)return 0;}
+  else if(id==71){if(v.submapper>1)return 0;}
   else if(id==78){if(v.submapper!=1&&v.submapper!=3)return 0;}
   else if(v.submapper)return 0;
   if(v.chr?v.vram!=0:v.vram!=8192)return 0;
-  unsigned expected=(id==1||id==4)?8192:id==5?32768:0;
+  unsigned expected=(id==1||id==4||nina)?8192:id==5?32768:0;
   if(v.wram+v.nvram!=expected)return 0;
  }
  if(id==0&&(v.prg>32768||(!v.nes2&&v.chr!=8192)||v.chr>8192))return 0;
  if(id==3&&(!v.chr||v.prg>32768||v.chr>32768))return 0;
  if(id==7&&(v.chr||v.prg<32768))return 0;
  if(id==11&&(!v.chr||v.prg<32768||v.chr>131072))return 0;
+ if(id==34&&(v.prg<32768||(nina?(!v.chr||v.chr>65536||v.prg>65536):(v.chr>8192||v.prg>262144))))return 0;
+ if(id==71&&(v.chr||v.prg<32768||v.prg>262144))return 0;
  if(id==66&&(!v.chr||v.prg<32768||v.prg>131072||v.chr>32768))return 0;
  if(id==78&&(!v.chr||v.prg>131072||v.chr>131072))return 0;
  if((id==5||id==90)&&!v.chr)return 0;

@@ -1,0 +1,13 @@
+{
+  "version": "0.8.13-dev",
+  "installer_sha256": "df928d56f009c57f4e2da92b91580f08aa2e064b537767b6a5ea076381ec0637",
+  "fresh_repeat_upgrade": true,
+  "configuration_preserved": true,
+  "production_player": true,
+  "mui_open_close": true,
+  "installed_smoke_frames": 300,
+  "installed_smoke_starvations": 6,
+  "installed_quiet_frames": 900,
+  "installed_quiet_starvations": 0,
+  "installed_quiet_completed_samples": 479211
+}

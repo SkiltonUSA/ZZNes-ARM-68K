@@ -81,7 +81,7 @@ def main():
  if a.audio_noise_spans:out=ROOT/'.context/noise-spans-build';stage=out/'player';lib=out/'library'
  if a.audio_noise_muted:out=ROOT/'.context/noise-muted-build';stage=out/'player';lib=out/'library'
  if a.trainer_test:out=ROOT/'.context/trainer-build';stage=out/'player';lib=out/'library';m['version']+=' trainer test'
- if a.cartridge_test:m["version"]="0.8.12-dev cartridge candidate"
+ if a.cartridge_test:m["version"]+=" cartridge candidate"
  if a.output_dir:
   out=a.output_dir.resolve() if a.output_dir.is_absolute() else (ROOT/a.output_dir).resolve()
   if not out.is_relative_to(ROOT) or out==ROOT or out.exists():p.error('--output-dir must be a new directory inside the repository')
@@ -133,6 +133,8 @@ def main():
   if release_hq or a.cartridge_test:
    from prepare_cartridge_formats import prepare
    prepare(core,stage,lib,out/"common")
+   from prepare_discrete_boards import SOURCES
+   m['arm_sources'].extend(str((core/name).relative_to(ROOT)) for name in SOURCES)
   if a.audio_core_quality is not None:
    p=core/'compat_core.cpp';text=p.read_text();assert text.count('FSettings.soundq=0;')==1
    p.write_text(text.replace('FSettings.soundq=0;',f'FSettings.soundq={a.audio_core_quality};'))

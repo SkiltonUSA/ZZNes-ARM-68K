@@ -5,14 +5,16 @@ from prepare_trainers import once
 ROOT=Path(__file__).resolve().parents[1]
 
 def core(path):
+ from prepare_discrete_boards import prepare
+ prepare(path)
  p=Path(path)/'compat_core.cpp';s=p.read_text()
- s=once(s,'static unsigned chosen_pal;', 'void ANROM_Init(CartInfo*);void Mapper11_Init(CartInfo*);void MHROM_Init(CartInfo*);\nstatic unsigned chosen_pal;')
+ s=once(s,'static unsigned chosen_pal;', 'void ANROM_Init(CartInfo*);void Mapper11_Init(CartInfo*);void MHROM_Init(CartInfo*);void Mapper34_Init(CartInfo*);void Mapper71_Init(CartInfo*);\nstatic unsigned chosen_pal;')
  s=once(s,' unsigned payload=16+((rom[6]&4)?512u:0u);',' struct fc_cartridge_info meta;if(!fc_cartridge_parse(rom,size,&meta))return 1;\n unsigned payload=meta.payload;')
  s=once(s,'unsigned prg=rom[4]*16384u,chr=rom[5]*8192u;', 'unsigned prg=meta.prg,chr=meta.chr;')
  s=once(s,'cart.mirror=(id==78&&(rom[6]&8))?2:(rom[6]&1);cart.battery=!!(rom[6]&2);', '''cart.mirror=meta.mirror;cart.battery=meta.battery;
  cart.ines2=meta.nes2;cart.submapper=meta.submapper;cart.wram_size=meta.wram;
  cart.battery_wram_size=meta.nvram;cart.vram_size=meta.vram;cart.battery_vram_size=0;''')
- s=once(s,'else if(id==78)Mapper78_Init(&cart);','else if(id==7)ANROM_Init(&cart);else if(id==11)Mapper11_Init(&cart);else if(id==66)MHROM_Init(&cart);else if(id==78)Mapper78_Init(&cart);')
+ s=once(s,'else if(id==78)Mapper78_Init(&cart);','else if(id==7)ANROM_Init(&cart);else if(id==11)Mapper11_Init(&cart);else if(id==34)Mapper34_Init(&cart);else if(id==66)MHROM_Init(&cart);else if(id==71)Mapper71_Init(&cart);else if(id==78)Mapper78_Init(&cart);')
  s=once(s,' fc_battery_loaded();', ''' // NES 2.0 CNROM can explicitly specify no CPU RAM.
  if(meta.nes2&&id==3&&!meta.wram){SetReadHandler(0x6000,0x7fff,readnull);SetWriteHandler(0x6000,0x7fff,writenull);}
  fc_battery_loaded();''')

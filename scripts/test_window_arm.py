@@ -1,16 +1,19 @@
 """Relocated ARM scaling checks; not physical cache/scanout or audio proof."""
 import importlib.util,json,struct,sys
 from pathlib import Path
+import argparse
+parser=argparse.ArgumentParser(description=__doc__)
+parser.add_argument("--build",type=Path,default=Path(__file__).resolve().parents[1]/".context/ax-release-build")
+build=parser.parse_args().build.resolve()
 from unicorn.arm_const import *
 root=Path(__file__).resolve().parents[1]
 for repo,snes in [(root.name, json.loads((root/'docs/current-build.json').read_text())['console']=='ZZSNES')]:
  r=root
  spec=importlib.util.spec_from_file_location('engine',r/'tests/amiga/emulator/check_current_arm.py');m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m)
  m.block=0x6000000 if snes else 0x3000000
- if snes:
-  spec=importlib.util.spec_from_file_location('pack',r/'.context/ax-release-build/core/elf.py');pack=importlib.util.module_from_spec(spec);spec.loader.exec_module(pack);m.unpack=pack.unpack
+ spec=importlib.util.spec_from_file_location('pack',build/'core/elf.py');pack=importlib.util.module_from_spec(spec);spec.loader.exec_module(pack);m.unpack=pack.unpack
  m.raw=struct.pack('<61440H',*[(i*17)&(65535 if snes else 511)for i in range(61440)])
- elf=r/'.context/ax-release-build/player'/('pocket.elf'if snes else'fceux.elf')
+ elf=build/'player'/('pocket.elf'if snes else'fceux.elf')
  for base in [0x12000040,0x150020c0]:
   u,call,addr,mapping,l1,counts=m.engine(elf,base)
   mapped=0x200000 if snes else 0x100000;u.mem_map(mapping+mapped,0x400000-mapped)

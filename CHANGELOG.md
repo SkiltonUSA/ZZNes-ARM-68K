@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.8.13 Beta
+
+- Add mapper 34: separate BNROM and NINA-001/002 register maps, bus conflicts, RAM and CHR banking; preserve their mapper state.
+- Add mapper 71: Camerica bank selection and legacy/explicit Fire Hawk mirroring.
+- Add BNROM and NINA-001/002 UNIF import, including single-ROM ZIPs.
+- Accept the exact legacy MJR header tag without changing the input ROM; fixes rejection of the supplied Lolo 3 file.
+- Use Classic fullscreen scanlines for fresh preferences; preserve saved choices.
+- Extend CRC-selected MMC1/MMC5 RAM/battery and trainer tests. Keep existing synthesis, timing and legacy saves.
+- Rebuild matching launcher/player versions and refresh offline installer documents.
+- [Board limits](docs/discrete-boards.md) · [Validation](docs/validation/release-0813/README.md).
+
 ## 0.8.12 Beta
 
 - Add NES 2.0 size, region, RAM and supported submapper interpretation.

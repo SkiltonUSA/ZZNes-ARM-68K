@@ -1,3 +1,24 @@
+## 0.8.13 Beta installed — 29 November 2026
+
+Matching launcher/player and signed AmiPkg installed in SD032G:Emulator/ZZNES.
+Final source build is `.context/release-0.8.13-r3`; do not substitute earlier r2
+or cartridge candidates. [Identities and validation](validation/release-0813/README.md).
+The r2 49-run library/audio batch is separately labelled. Final r3 corrects the
+explicit Fire Hawk $8000-$9FFF mirroring decode, with native/ARM/physical tests.
+MJR recognition fixes the supplied Lolo3 header; original ROMs remain unchanged.
+Fresh settings use Classic fullscreen scanlines; existing preferences survive.
+
+Fresh/repeat/upgrade, binary/README hashes, settings preservation, installed-player
+and MUI clean exits pass. Rollback files and prior receipts are retained separately
+in SD032G:Dev/NESInstall0813/Previous. Core1 ends idle; KEEP 800 MHz is unchanged.
+The 300-frame installation smoke with bridge polling recorded six callback
+starvations; a 900-frame quiet repeat delivered all 479,211 samples with zero
+starvation and clean shutdown. Listening and hands-on USB/CD32/Sega acceptance
+remain unverified this round.
+Additional boards and full upstream mapper parity remain future scope.
+
+Earlier entries are historical.
+
 ## 0.8.12 Beta installed — 26 November 2026
 
 The signed 0.8.12-dev package is installed at SD032G:Emulator/ZZNES. It promotes

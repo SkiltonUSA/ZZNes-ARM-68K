@@ -1,0 +1,1 @@
+PASS 8192 controller combinations: pad/joystick type gates, directions, Select/Start, fire swap, keyboard merge, release and missing library

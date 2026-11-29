@@ -1,7 +1,9 @@
 # ZZNES 0.8.8 Beta validation
 
+Historical record. Current release: [0.8.13 validation](validation/release-0813/README.md).
+
 The matching launcher/player include corrected shared PCM, optimized HQ synthesis
-and legacy-state support. [Executable hashes](release-build.json).
+and legacy-state support. Executable identities for this historical release are retained in the linked records.
 
 | Asset | Bytes | SHA256 |
 | --- | ---: | --- |
