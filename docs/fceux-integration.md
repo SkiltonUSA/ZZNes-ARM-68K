@@ -59,7 +59,7 @@ free ZZ9000 memory. Continue to allocate through Exec and verify mappings.
 Version 0.8.11 integrates battery persistence for supported mapper 1/4/5 boards.
 Version 0.8.12 adds bounded NES 2.0/UNIF and mapper IDs 7/11/66; trainer
 handling is retained. Version 0.8.13 adds bounded mapper 34/71 and BNROM/NINA UNIF boards. This does not enable
-the remaining imported boards. [Battery limits](battery-saves.md). Existing save files must remain intact
+all remaining imported boards. Version 0.8.14 adds twelve more IDs covering MMC2/4, Namco, VRC and Sunsoft families: [scope and limits](extended-mappers.md). [Battery limits](battery-saves.md). Existing save files must remain intact
 when the new state implementation is introduced. Region, submapper and board
 wiring must be passed into the mapper, not inferred from its numeric ID alone.
 

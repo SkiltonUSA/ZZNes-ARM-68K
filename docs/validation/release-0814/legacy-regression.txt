@@ -1,0 +1,50 @@
+PASS NES 2.0 fields, exponent bounds, submappers, authoritative timing; UNIF board/length/CRC/duplicate checks
+PASS mapper 2 NES1 sub0: PRG/CHR banks, bus conflict and state restoration
+PASS mapper 2 NES2 sub0: PRG/CHR banks, bus conflict and state restoration
+PASS mapper 2 NES2 sub1: PRG/CHR banks, bus conflict and state restoration
+PASS mapper 2 NES2 sub2: PRG/CHR banks, bus conflict and state restoration
+PASS mapper 3 NES1 sub0: PRG/CHR banks, bus conflict and state restoration
+PASS mapper 3 NES2 sub0: PRG/CHR banks, bus conflict and state restoration
+PASS mapper 3 NES2 sub1: PRG/CHR banks, bus conflict and state restoration
+PASS mapper 3 NES2 sub2: PRG/CHR banks, bus conflict and state restoration
+PASS mapper 7 NES1 sub0: PRG/CHR banks, bus conflict and state restoration
+PASS mapper 7 NES2 sub0: PRG/CHR banks, bus conflict and state restoration
+PASS mapper 7 NES2 sub1: PRG/CHR banks, bus conflict and state restoration
+PASS mapper 7 NES2 sub2: PRG/CHR banks, bus conflict and state restoration
+PASS mapper 11 NES1 sub0: PRG/CHR banks, bus conflict and state restoration
+PASS mapper 11 NES2 sub0: PRG/CHR banks, bus conflict and state restoration
+PASS mapper 11 NES2 sub1: PRG/CHR banks, bus conflict and state restoration
+PASS mapper 11 NES2 sub2: PRG/CHR banks, bus conflict and state restoration
+PASS mapper 66 NES1 sub0: PRG/CHR banks, bus conflict and state restoration
+PASS mapper 66 NES2 sub0: PRG/CHR banks, bus conflict and state restoration
+PASS mapper 7 NES1 trainer guest execution, read fallback, restore and source preservation
+PASS mapper 7 NES2 trainer guest execution, read fallback, restore and source preservation
+PASS mapper 11 NES1 trainer guest execution, read fallback, restore and source preservation
+PASS mapper 11 NES2 trainer guest execution, read fallback, restore and source preservation
+PASS mapper 34 NES1 trainer guest execution, read fallback, restore and source preservation
+PASS mapper 34 NES2 trainer guest execution, read fallback, restore and source preservation
+PASS mapper 66 NES1 trainer guest execution, read fallback, restore and source preservation
+PASS mapper 66 NES2 trainer guest execution, read fallback, restore and source preservation
+PASS mapper 71 NES1 trainer guest execution, read fallback, restore and source preservation
+PASS mapper 71 NES2 trainer guest execution, read fallback, restore and source preservation
+PASS mapper 1 battery 8192 bytes trainer=0: bank writes, power/import ordering, guest execution and state restoration
+PASS mapper 1 battery 8192 bytes trainer=1: bank writes, power/import ordering, guest execution and state restoration
+PASS mapper 4 battery 8192 bytes trainer=0: bank writes, power/import ordering, guest execution and state restoration
+PASS mapper 4 battery 8192 bytes trainer=1: bank writes, power/import ordering, guest execution and state restoration
+PASS mapper 5 battery 32768 bytes trainer=0: bank writes, power/import ordering, guest execution and state restoration
+PASS mapper 5 battery 32768 bytes trainer=1: bank writes, power/import ordering, guest execution and state restoration
+PASS mapper 34 sub0 NES1 discrete: address decode, banking, mirroring, RAM and state restore
+PASS mapper 34 sub0 NES1 NINA: address decode, banking, mirroring, RAM and state restore
+PASS mapper 34 sub0 NES2 discrete: address decode, banking, mirroring, RAM and state restore
+PASS mapper 34 sub0 NES2 NINA: address decode, banking, mirroring, RAM and state restore
+PASS mapper 34 sub1 NES2 NINA: address decode, banking, mirroring, RAM and state restore
+PASS mapper 34 sub2 NES2 discrete: address decode, banking, mirroring, RAM and state restore
+PASS mapper 71 sub0 NES1 discrete: address decode, banking, mirroring, RAM and state restore
+PASS mapper 71 sub0 NES2 discrete: address decode, banking, mirroring, RAM and state restore
+PASS mapper 71 sub1 NES2 discrete: address decode, banking, mirroring, RAM and state restore
+PASS mapper 1 CRC c6182024 NES1: 16 KiB RAM, 8 KiB persistent region, bank separation and state restore
+PASS mapper 1 CRC c6182024 NES2: 8 KiB RAM, 8 KiB persistent region, bank separation and state restore
+PASS mapper 5 CRC 0ec6c023 NES1: 8 KiB RAM, 8 KiB persistent region, bank separation and state restore
+PASS mapper 5 CRC fe3488d1 NES1: 16 KiB RAM, 8 KiB persistent region, bank separation and state restore
+PASS mapper 5 CRC f011e490 NES1: 32 KiB RAM, 32 KiB persistent region, bank separation and state restore
+PASS mapper 5 CRC 0ec6c023 NES2: 32 KiB RAM, 32 KiB persistent region, bank separation and state restore

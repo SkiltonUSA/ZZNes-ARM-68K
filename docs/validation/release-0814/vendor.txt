@@ -1,0 +1,2 @@
+python3 scripts/prepare_fceux_full.py --verify
+PASS: pinned FCEUX source and 219 mapper registrations

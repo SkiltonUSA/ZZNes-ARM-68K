@@ -1,0 +1,71 @@
+OWNED amiga=50000040 arm_candidate=101f0040 size=50331648 nonce=017aba01
+BOOTSTRAP amiga=40cebc00 arm=00edbc00 (P96 allocated/locked)
+MAP status=4d415031 SCTLR=08c50878 MIDR=413fc090 MPIDR=80000001
+MAPPING PASS (eight nonce-derived words)
+ARM ready=41524d31 SCTLR=08c5187d MIDR=413fc090 MPIDR=80000001
+REGION NTSC period_us=16639
+CARTRIDGE mapper=5 submapper=0 PRG=262144 CHR=131072 battery=0
+STAGE ROM published; initializing core
+STATE synthesis=HQ
+STATE load OK path=SD032G:Dev/NES0814R2/legacy-cv3.state
+STAGE core initialized; calibrating clock
+STAGE opening display
+WINDOW scale=1 geometry=320x240
+SCANLINE_BACKEND window=1 hardware=0 software=2 parity=0
+BUFFERS pixels=00000000 indices=09683b14 legacy_host=0
+JOYSTICK available=1 port=1; red=A blue=B green=Select play=Start
+AUDIO task: per-app AHI mode=0002000e mix=22030; three immutable buffers
+PLAYER FCEUX CPU/old PPU/APU, auto-region 32kHz HQ default; saves retain synthesis; P pause, M mute, Q/Esc quit; bounded picture omission; every core/APU frame retained
+ZZFCEUX START ROM=SD032G:Dev/ConsoleValidation/cv3.nes bytes=393232 timer_hz=399812050 core_only=0
+FRAME n=1 cycles=8963931 core_hash=6e049cb4 output_hash=ddcf3478 cpu_ppu_us=10063
+FRAME n=600 cycles=26802451 core_hash=53f87d15 output_hash=811c9dc5 cpu_ppu_us=10075
+FRAME n=1200 cycles=44670752 core_hash=1a9490e6 output_hash=811c9dc5 cpu_ppu_us=9679
+FRAME n=1800 cycles=62539052 core_hash=35390c9e output_hash=811c9dc5 cpu_ppu_us=9779
+FRAME n=2400 cycles=80407353 core_hash=a0b1ad86 output_hash=811c9dc5 cpu_ppu_us=9924
+FRAME n=3000 cycles=98275652 core_hash=dee814b0 output_hash=811c9dc5 cpu_ppu_us=10005
+FULLSCREEN_END queued=2061 flips=2061 pending=-1 ack_wait_us=0 fault=0
+AUDIO_OUTPUT mode=0002000e mix=22030 callbacks=1002 silence_queued=2 starvations=0
+AUDIO_TASK queued=1597369 submitted=1597369 completed=1597369 highwater=9 error=0 stopped=1
+AUDIO_END samples=1597369 gaps=0
+PRESENT_OPTIONS window=1 scanlines=1 fps=0 optimised=1 neon_frames=2061
+STAGE closing frontend; requesting ARM return next
+ZZFCEUX END exit=0 frames=3000 elapsed_us=50470542 core_total_us=29719720 output_hash=811c9dc5
+DIRECT_END challenges=2061 verified_frames=1 copy_us=3948701
+PLAYER_PROFILE audio_prepare_us=3067398 flip_drain_us=77206 audio_wait_us=79847 audio_copy_us=1078317 audio_send_us=0
+ARM_REQUEST_PROFILE frame_us=31068729 present_us=4901740
+PRESENT_PROFILE pre_us=454610 request_us=5616985 post_us=742736
+FRAME_TIMING stage=0 count=2940 mean_us=10998 max_us=67638 bins=0,0,2912,16,11,1
+FRAME_TIMING stage=1 count=2940 mean_us=45 max_us=7661 bins=2930,10,0,0,0,0
+FRAME_TIMING stage=2 count=2940 mean_us=1047 max_us=60545 bins=2273,638,26,1,1,1
+FRAME_TIMING stage=3 count=2019 mean_us=3249 max_us=18447 bins=0,2005,13,1,0,0
+FRAME_TIMING stage=4 count=2940 mean_us=16582 max_us=78893 bins=0,0,1810,932,185,13
+FRAME_TIMING stage=5 count=0 mean_us=0 max_us=0 bins=0,0,0,0,0,0
+INPUT_PROFILE changes=0
+JOYSTICK_END polls=3000 active=0 last_type=10000000
+AUDIO_IO_PROFILE send_us=0 waitio_us=0
+WAIT_PROFILE kind=0 calls=0 requested_us=0 actual_us=0 max_us=0
+WAIT_PROFILE kind=1 calls=14 requested_us=14000 actual_us=19947 max_us=2885
+WAIT_PROFILE kind=2 calls=0 requested_us=0 actual_us=0 max_us=0
+WAIT_PROFILE kind=3 calls=0 requested_us=0 actual_us=0 max_us=0
+WAIT_PROFILE kind=4 calls=0 requested_us=0 actual_us=0 max_us=0
+WAIT_PROFILE kind=5 calls=0 requested_us=0 actual_us=0 max_us=0
+PROFILE frames=3000 request_us=32907444 copy_us=0 colour_us=0 draw_us=11083741 waits=14
+EXIT epilogue=52455431 cache_echoes=0 rounds=0
+CACHE original=08c50878 running=08c5187d restored=08c50878
+MMU_RESTORE phase=3 register_mismatches=00000000 cpsr_control=1d3 expected=1d3 ttbr=10244000 ccsidr=701fe019 witness_bad=0 mailbox_rounds=5065
+REGISTER n=0 original=08c50878 restored=08c50878
+REGISTER n=1 original=00000000 restored=00000000
+REGISTER n=2 original=02000001 restored=02000001
+REGISTER n=3 original=00000000 restored=00000000
+REGISTER n=4 original=00000000 restored=00000000
+REGISTER n=5 original=00000001 restored=00000001
+REGISTER n=6 original=600f01d3 restored=600f01d3
+REGISTER n=7 original=00000006 restored=00000006
+REGISTER n=8 original=00000000 restored=00000000
+REGISTER n=9 original=00098aa4 restored=00098aa4
+REGISTER n=10 original=44e048e0 restored=44e048e0
+REGISTER n=11 original=00000000 restored=00000000
+REGISTER n=12 original=00000001 restored=00000001
+REGISTER n=13 original=72360000 restored=72360000
+SCANLINE_BACKEND released: hardware=0
+LAUNCHER exit=0; owned memory released

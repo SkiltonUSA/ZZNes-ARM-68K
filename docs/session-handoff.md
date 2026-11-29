@@ -1,3 +1,28 @@
+## 0.8.14 Beta installed — 29 November 2026
+
+Matching launcher/player and signed AmiPkg installed in SD032G:Emulator/ZZNES.
+Final source build is `.context/release-0.8.14-r2`; r1 is intermediate evidence
+and must not replace it. Adds twelve mapper IDs, expansion-audio state and
+battery integration; [scope](extended-mappers.md) and
+[identities/validation](validation/release-0814/README.md).
+
+88 native configurations and 24 final ARM live/fresh replay cases pass. R1's
+36 physical runs pass; final R2 repeats Sunsoft 4 PAL/NTSC upper-bank states,
+five expansion-audio runs and two old game saves. All report complete PCM and
+zero starvation with clean cleanup. R2 fixes standard Sunsoft 4 bank/RAM control,
+which r1's lower-bank test did not cover.
+
+Fresh/repeat/production AmiPkg checks pass; settings retained. Installed 900-frame
+smoke delivers all samples but records two callback starvations. Quiet 3000-frame
+repeat delivers 1597369 samples, 0 starvations, clean teardown. MUI opens/closes
+normally. Previous binaries/config/receipts remain separately in
+SD032G:Dev/NESInstall0814/Previous. Core1 idle; fault 0; KEEP 800 MHz unchanged.
+Firmware/startup/global audio untouched; ZZ8-Bit launcher left alone.
+Broader game/listening/controller acceptance and documented board variants remain
+pending. No general FPS or audible-quality improvement is claimed.
+
+Earlier entries are historical.
+
 ## 0.8.13 Beta installed — 29 November 2026
 
 Matching launcher/player and signed AmiPkg installed in SD032G:Emulator/ZZNES.

@@ -1,0 +1,2 @@
+PASS exact C signature verifier: valid catalogue, tamper rejection, absent key
+PASS package: exact binaries, per-file hashes, current offline documents, private-data exclusion, dependency/signature checks before installation

@@ -13,7 +13,7 @@ def edit(path, before, after):
     path.write_text(text.replace(before, after))
 
 
-def prepare(core, stage, library):
+def prepare_core(core):
     # FlushEmulateSound retains exactly NCOEFFS+1 samples at the beginning of
     # WaveHi and clears its tail. Save only that live history, not 160 KiB.
     coeffs = (core / 'fcoeffs.h').read_text()
@@ -43,6 +43,10 @@ static SFORMAT *state_groups[]={''')
     offset = text.index('static unsigned state_payload(')
     state.write_text(text[:offset] + (ROOT / 'development/output-quality-20261030/hq_state_io.h').read_text())
     edit(state, 'pinned old-PPU/LQ core.', 'pinned old-PPU/LQ and HQ core.')
+
+
+def prepare(core, stage, library):
+    prepare_core(core)
     checks = library / 'library_saves.h'
     edit(checks, 'le32(p+4)==1&&',
          '((le32(p+4)==1&&le32(p+24)==0x20261011u)||(le32(p+4)==2&&le32(p+24)==0x20261030u))&&')

@@ -1,0 +1,8 @@
+{
+  "version": "0.8.14-dev",
+  "installer_sha256": "6489b63baebdeb820ad8763f44203dbb87359feafa5250778b8cdb5ede063641",
+  "fresh_repeat_upgrade": true,
+  "configuration_preserved": true,
+  "production_player": true,
+  "mui_open_close": true
+}

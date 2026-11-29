@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.8.14 Beta
+
+- Integrate mapper IDs 9, 10, 19, 21, 22, 23, 24, 25, 26, 68, 69 and 85.
+- Add PPU latch banking, VRC cycle IRQs and Sunsoft counter rollover handling.
+- Correct Sunsoft 4 standard PRG bank selection and RAM write enable.
+- Preserve expansion oscillators, IRQ prescalers and Namco internal sound RAM.
+- Store VRC7 FM state without runtime pointers; prepare exact integer FM tables
+  for the fixed 32 kHz synthesis source without ARM libm dependencies.
+- Retain legacy saves, audio output choices and existing settings.
+- [Compatibility scope](docs/extended-mappers.md), [validation](docs/validation/release-0814/README.md).
+
+
 ## 0.8.13 Beta
 
 - Add mapper 34: separate BNROM and NINA-001/002 register maps, bus conflicts, RAM and CHR banking; preserve their mapper state.

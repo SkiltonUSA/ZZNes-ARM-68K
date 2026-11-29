@@ -1,21 +1,21 @@
 {
-  "version": "0.8.13-dev",
-  "release": "v0.8.13-beta",
-  "build_directory": ".context/release-0.8.13-r3",
-  "build_command": "python3 scripts/build_current.py --release-ax --output-dir .context/release-0.8.13-r3",
+  "version": "0.8.14-dev",
+  "release": "v0.8.14-beta",
+  "build_directory": ".context/release-0.8.14-r2",
+  "build_command": "python3 scripts/build_current.py --release-ax --output-dir .context/release-0.8.14-r2",
   "executables": {
     "ZZNES": {
-      "bytes": 294716,
-      "sha256": "e352d8a96a089a855ba7bb8a0432fe75526c61a17aaad1ffb249a1372127c770"
+      "bytes": 295260,
+      "sha256": "57776360be0f23fd3f793f6f32808f4cc650111814605b1ba5588647a1ad5bf4"
     },
     "ZZFceux-ui": {
-      "bytes": 596872,
-      "sha256": "ba74c5485b30c33ec9ed82ad3afef3d4d24b8f3a5d5cf7af898ca4a6bbf9b82a"
+      "bytes": 653584,
+      "sha256": "d23c0601e0ba88a9bd343169e4338927d499b76722de65e9973b402bc123822d"
     },
     "ZZClock": {
       "bytes": 16212,
       "sha256": "b0ab72855e3e1aa9e5a9cf072ff3f7e2892b70f4b2b7193f000ff26381edf4d0"
     }
   },
-  "validation": "docs/validation/release-0813/README.md"
+  "validation": "docs/validation/release-0814/README.md"
 }

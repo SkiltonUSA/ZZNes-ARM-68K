@@ -53,3 +53,9 @@ Multiple persistent regions remain refused.
 Audio synthesis, guest CPU timing and the save-state schema are unchanged.
 
 [Tests and build identities](validation/battery-save/README.md).
+
+## Additional boards in 0.8.14
+
+Supported mapper 10/19/21/23/24/25/26/68/69/85 battery boards are enabled.
+Mapper 19 persists 8 KiB RAM plus 128 bytes of internal sound RAM; the others
+use 8 KiB. [Board and state limits](extended-mappers.md).

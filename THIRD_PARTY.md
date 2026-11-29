@@ -6,6 +6,7 @@ Selected upstream sources retain their notices and exact pinned hashes:
 | Component | Provenance and license |
 | --- | --- |
 | FCEUX | `amiga/fceux_bench/vendor/upstream.json`; GPL-2.0-or-later, `vendor/COPYING` |
+| Extended FCEUX boards and emu2413 | `development/fceux-full/upstream.json`; pinned FCEUX GPL-2.0-or-later distribution. FM emulator by Mitsutaka Okazaki, VRC7 adaptation by xodnizel; original notices in `vendor/src/boards/emu2413.c` |
 | Mesen CPU | `amiga/mesen_bench/vendor/upstream.json`; GPL-3.0-or-later, `vendor/LICENSE` |
 | Mesen PPU and player | `amiga/mesen_nes/vendor/upstream.json` and `vendor/player/upstream.json`; upstream Mesen license |
 | blip_buf | Shay Green; notices in `amiga/mesen_nes/vendor/player/blip_buf.*`, `COPYING.LGPL` |

@@ -1,16 +1,17 @@
 # Current NES cartridge support
 
-This describes the rebuilt player packaged with **0.8.13 Beta**, not the entire
+This describes the rebuilt player packaged with **0.8.14 Beta**, not the entire
 imported FCEUX source tree. The executable identity is recorded in
 [the installer manifest](installer-refresh-inputs.json).
 
 | Item | Current behaviour |
 | --- | --- |
 | Header | Bounded iNES/NES 2.0; PAL/NTSC detection and exact legacy DiskDude/MJR signature handling |
-| Mapper IDs | 0, 1, 2, 3, 4, 5, 7, 11, 34, 66, 71, 78, 90; additional board-specific size/mirroring limits apply |
+| Mapper IDs | 0, 1, 2, 3, 4, 5, 7, 9, 10, 11, 19, 21–26, 34, 66, 68, 69, 71, 78, 85, 90; additional board-specific size/mirroring limits apply |
 | PRG / CHR | Up to 512 KiB PRG and 256 KiB CHR; power-of-two sizing; CHR RAM only where the mapper gate permits |
 | Trainer | 512-byte iNES trainer loaded at $7000–$71FF on supported mapper IDs; preserved through ZIP and padding recovery |
-| Battery flag | Supported mapper 1/4/5 boards: one core-declared persistent RAM region, 1–32 KiB; other battery boards rejected |
+| Battery flag | Supported mapper 1/4/5/10/19/21/23/24/25/26/68/69/85 boards: one core-declared persistent RAM region, 1–32 KiB; other battery boards rejected |
+| New-board RAM declarations | NES 2.0 mapper 10/19/21/23/24/25/26/68/69/85 currently require 8 KiB CPU RAM (volatile or battery); mapper 9/22 require none. Legacy iNES retains board defaults. Namco saves also include 128 bytes of internal sound RAM. |
 | NES 2.0 | Explicit region/RAM and supported submappers, bounded exponent sizes; [limits](cartridge-formats.md) |
 | UNIF | Selected NROM/UxROM/CNROM/AxROM/GxROM/BNROM/NINA board names, revisions 1–7; launcher normalizes validated chunks without changing the source |
 | Other mappers | Not accepted by the current loader |

@@ -1,0 +1,1274 @@
+[
+  {
+    "case": "m9n",
+    "mapper": 9,
+    "pal": 0,
+    "first": [
+      {
+        "cycles": 29783,
+        "pixels": 3095223749,
+        "audio": 906514474,
+        "samples": 524,
+        "nonzero": 524
+      },
+      {
+        "cycles": 59564,
+        "pixels": 3095223749,
+        "audio": 2739752679,
+        "samples": 533,
+        "nonzero": 533
+      },
+      {
+        "cycles": 89342,
+        "pixels": 3095223749,
+        "audio": 2298635768,
+        "samples": 532,
+        "nonzero": 532
+      }
+    ],
+    "replay": [
+      {
+        "cycles": 119123,
+        "pixels": 3095223749,
+        "audio": 1331653645,
+        "samples": 533,
+        "nonzero": 533
+      },
+      {
+        "cycles": 148904,
+        "pixels": 3095223749,
+        "audio": 2190587489,
+        "samples": 532,
+        "nonzero": 532
+      },
+      {
+        "cycles": 178685,
+        "pixels": 3095223749,
+        "audio": 3525363930,
+        "samples": 533,
+        "nonzero": 533
+      }
+    ],
+    "state_bytes": 17449,
+    "fresh_relocated": true
+  },
+  {
+    "case": "m9p",
+    "mapper": 9,
+    "pal": 1,
+    "first": [
+      {
+        "cycles": 33248,
+        "pixels": 3095223749,
+        "audio": 2336355966,
+        "samples": 631,
+        "nonzero": 631
+      },
+      {
+        "cycles": 66497,
+        "pixels": 3095223749,
+        "audio": 2406403220,
+        "samples": 640,
+        "nonzero": 640
+      },
+      {
+        "cycles": 99743,
+        "pixels": 3095223749,
+        "audio": 2434138658,
+        "samples": 640,
+        "nonzero": 640
+      }
+    ],
+    "replay": [
+      {
+        "cycles": 132992,
+        "pixels": 3095223749,
+        "audio": 3136844581,
+        "samples": 640,
+        "nonzero": 640
+      },
+      {
+        "cycles": 166238,
+        "pixels": 3095223749,
+        "audio": 3137236316,
+        "samples": 640,
+        "nonzero": 640
+      },
+      {
+        "cycles": 199487,
+        "pixels": 3095223749,
+        "audio": 231184501,
+        "samples": 640,
+        "nonzero": 640
+      }
+    ],
+    "state_bytes": 17449,
+    "fresh_relocated": true
+  },
+  {
+    "case": "m10n",
+    "mapper": 10,
+    "pal": 0,
+    "first": [
+      {
+        "cycles": 29783,
+        "pixels": 3095223749,
+        "audio": 906514474,
+        "samples": 524,
+        "nonzero": 524
+      },
+      {
+        "cycles": 59564,
+        "pixels": 3095223749,
+        "audio": 2739752679,
+        "samples": 533,
+        "nonzero": 533
+      },
+      {
+        "cycles": 89342,
+        "pixels": 3095223749,
+        "audio": 2298635768,
+        "samples": 532,
+        "nonzero": 532
+      }
+    ],
+    "replay": [
+      {
+        "cycles": 119123,
+        "pixels": 3095223749,
+        "audio": 1331653645,
+        "samples": 533,
+        "nonzero": 533
+      },
+      {
+        "cycles": 148904,
+        "pixels": 3095223749,
+        "audio": 2190587489,
+        "samples": 532,
+        "nonzero": 532
+      },
+      {
+        "cycles": 178685,
+        "pixels": 3095223749,
+        "audio": 3525363930,
+        "samples": 533,
+        "nonzero": 533
+      }
+    ],
+    "state_bytes": 25641,
+    "fresh_relocated": true
+  },
+  {
+    "case": "m10p",
+    "mapper": 10,
+    "pal": 1,
+    "first": [
+      {
+        "cycles": 33248,
+        "pixels": 3095223749,
+        "audio": 2336355966,
+        "samples": 631,
+        "nonzero": 631
+      },
+      {
+        "cycles": 66497,
+        "pixels": 3095223749,
+        "audio": 2406403220,
+        "samples": 640,
+        "nonzero": 640
+      },
+      {
+        "cycles": 99743,
+        "pixels": 3095223749,
+        "audio": 2434138658,
+        "samples": 640,
+        "nonzero": 640
+      }
+    ],
+    "replay": [
+      {
+        "cycles": 132992,
+        "pixels": 3095223749,
+        "audio": 3136844581,
+        "samples": 640,
+        "nonzero": 640
+      },
+      {
+        "cycles": 166238,
+        "pixels": 3095223749,
+        "audio": 3137236316,
+        "samples": 640,
+        "nonzero": 640
+      },
+      {
+        "cycles": 199487,
+        "pixels": 3095223749,
+        "audio": 231184501,
+        "samples": 640,
+        "nonzero": 640
+      }
+    ],
+    "state_bytes": 25641,
+    "fresh_relocated": true
+  },
+  {
+    "case": "m19n",
+    "mapper": 19,
+    "pal": 0,
+    "first": [
+      {
+        "cycles": 29783,
+        "pixels": 3095223749,
+        "audio": 1706170190,
+        "samples": 524,
+        "nonzero": 524
+      },
+      {
+        "cycles": 59564,
+        "pixels": 3095223749,
+        "audio": 3197048435,
+        "samples": 533,
+        "nonzero": 533
+      },
+      {
+        "cycles": 89342,
+        "pixels": 3095223749,
+        "audio": 3210774203,
+        "samples": 532,
+        "nonzero": 532
+      }
+    ],
+    "replay": [
+      {
+        "cycles": 119123,
+        "pixels": 3095223749,
+        "audio": 2745031249,
+        "samples": 533,
+        "nonzero": 533
+      },
+      {
+        "cycles": 148904,
+        "pixels": 3095223749,
+        "audio": 2004538146,
+        "samples": 532,
+        "nonzero": 532
+      },
+      {
+        "cycles": 178685,
+        "pixels": 3095223749,
+        "audio": 2112574146,
+        "samples": 533,
+        "nonzero": 533
+      }
+    ],
+    "state_bytes": 25854,
+    "fresh_relocated": true
+  },
+  {
+    "case": "m19p",
+    "mapper": 19,
+    "pal": 1,
+    "first": [
+      {
+        "cycles": 33248,
+        "pixels": 3095223749,
+        "audio": 3395896462,
+        "samples": 631,
+        "nonzero": 631
+      },
+      {
+        "cycles": 66497,
+        "pixels": 3095223749,
+        "audio": 3444803961,
+        "samples": 640,
+        "nonzero": 640
+      },
+      {
+        "cycles": 99743,
+        "pixels": 3095223749,
+        "audio": 670366567,
+        "samples": 640,
+        "nonzero": 640
+      }
+    ],
+    "replay": [
+      {
+        "cycles": 132992,
+        "pixels": 3095223749,
+        "audio": 3188708983,
+        "samples": 640,
+        "nonzero": 640
+      },
+      {
+        "cycles": 166238,
+        "pixels": 3095223749,
+        "audio": 1612236150,
+        "samples": 640,
+        "nonzero": 640
+      },
+      {
+        "cycles": 199487,
+        "pixels": 3095223749,
+        "audio": 2809577519,
+        "samples": 640,
+        "nonzero": 640
+      }
+    ],
+    "state_bytes": 25854,
+    "fresh_relocated": true
+  },
+  {
+    "case": "m21n",
+    "mapper": 21,
+    "pal": 0,
+    "first": [
+      {
+        "cycles": 29783,
+        "pixels": 3095223749,
+        "audio": 906514474,
+        "samples": 524,
+        "nonzero": 524
+      },
+      {
+        "cycles": 59564,
+        "pixels": 3095223749,
+        "audio": 2739752679,
+        "samples": 533,
+        "nonzero": 533
+      },
+      {
+        "cycles": 89342,
+        "pixels": 3095223749,
+        "audio": 2298635768,
+        "samples": 532,
+        "nonzero": 532
+      }
+    ],
+    "replay": [
+      {
+        "cycles": 119123,
+        "pixels": 3095223749,
+        "audio": 1331653645,
+        "samples": 533,
+        "nonzero": 533
+      },
+      {
+        "cycles": 148904,
+        "pixels": 3095223749,
+        "audio": 2190587489,
+        "samples": 532,
+        "nonzero": 532
+      },
+      {
+        "cycles": 178685,
+        "pixels": 3095223749,
+        "audio": 3525363930,
+        "samples": 533,
+        "nonzero": 533
+      }
+    ],
+    "state_bytes": 25672,
+    "fresh_relocated": true
+  },
+  {
+    "case": "m21p",
+    "mapper": 21,
+    "pal": 1,
+    "first": [
+      {
+        "cycles": 33248,
+        "pixels": 3095223749,
+        "audio": 2336355966,
+        "samples": 631,
+        "nonzero": 631
+      },
+      {
+        "cycles": 66497,
+        "pixels": 3095223749,
+        "audio": 2406403220,
+        "samples": 640,
+        "nonzero": 640
+      },
+      {
+        "cycles": 99743,
+        "pixels": 3095223749,
+        "audio": 2434138658,
+        "samples": 640,
+        "nonzero": 640
+      }
+    ],
+    "replay": [
+      {
+        "cycles": 132992,
+        "pixels": 3095223749,
+        "audio": 3136844581,
+        "samples": 640,
+        "nonzero": 640
+      },
+      {
+        "cycles": 166238,
+        "pixels": 3095223749,
+        "audio": 3137236316,
+        "samples": 640,
+        "nonzero": 640
+      },
+      {
+        "cycles": 199487,
+        "pixels": 3095223749,
+        "audio": 231184501,
+        "samples": 640,
+        "nonzero": 640
+      }
+    ],
+    "state_bytes": 25672,
+    "fresh_relocated": true
+  },
+  {
+    "case": "m22n",
+    "mapper": 22,
+    "pal": 0,
+    "first": [
+      {
+        "cycles": 29783,
+        "pixels": 3095223749,
+        "audio": 906514474,
+        "samples": 524,
+        "nonzero": 524
+      },
+      {
+        "cycles": 59564,
+        "pixels": 3095223749,
+        "audio": 2739752679,
+        "samples": 533,
+        "nonzero": 533
+      },
+      {
+        "cycles": 89342,
+        "pixels": 3095223749,
+        "audio": 2298635768,
+        "samples": 532,
+        "nonzero": 532
+      }
+    ],
+    "replay": [
+      {
+        "cycles": 119123,
+        "pixels": 3095223749,
+        "audio": 1331653645,
+        "samples": 533,
+        "nonzero": 533
+      },
+      {
+        "cycles": 148904,
+        "pixels": 3095223749,
+        "audio": 2190587489,
+        "samples": 532,
+        "nonzero": 532
+      },
+      {
+        "cycles": 178685,
+        "pixels": 3095223749,
+        "audio": 3525363930,
+        "samples": 533,
+        "nonzero": 533
+      }
+    ],
+    "state_bytes": 17480,
+    "fresh_relocated": true
+  },
+  {
+    "case": "m22p",
+    "mapper": 22,
+    "pal": 1,
+    "first": [
+      {
+        "cycles": 33248,
+        "pixels": 3095223749,
+        "audio": 2336355966,
+        "samples": 631,
+        "nonzero": 631
+      },
+      {
+        "cycles": 66497,
+        "pixels": 3095223749,
+        "audio": 2406403220,
+        "samples": 640,
+        "nonzero": 640
+      },
+      {
+        "cycles": 99743,
+        "pixels": 3095223749,
+        "audio": 2434138658,
+        "samples": 640,
+        "nonzero": 640
+      }
+    ],
+    "replay": [
+      {
+        "cycles": 132992,
+        "pixels": 3095223749,
+        "audio": 3136844581,
+        "samples": 640,
+        "nonzero": 640
+      },
+      {
+        "cycles": 166238,
+        "pixels": 3095223749,
+        "audio": 3137236316,
+        "samples": 640,
+        "nonzero": 640
+      },
+      {
+        "cycles": 199487,
+        "pixels": 3095223749,
+        "audio": 231184501,
+        "samples": 640,
+        "nonzero": 640
+      }
+    ],
+    "state_bytes": 17480,
+    "fresh_relocated": true
+  },
+  {
+    "case": "m23n",
+    "mapper": 23,
+    "pal": 0,
+    "first": [
+      {
+        "cycles": 29783,
+        "pixels": 3095223749,
+        "audio": 906514474,
+        "samples": 524,
+        "nonzero": 524
+      },
+      {
+        "cycles": 59564,
+        "pixels": 3095223749,
+        "audio": 2739752679,
+        "samples": 533,
+        "nonzero": 533
+      },
+      {
+        "cycles": 89342,
+        "pixels": 3095223749,
+        "audio": 2298635768,
+        "samples": 532,
+        "nonzero": 532
+      }
+    ],
+    "replay": [
+      {
+        "cycles": 119123,
+        "pixels": 3095223749,
+        "audio": 1331653645,
+        "samples": 533,
+        "nonzero": 533
+      },
+      {
+        "cycles": 148904,
+        "pixels": 3095223749,
+        "audio": 2190587489,
+        "samples": 532,
+        "nonzero": 532
+      },
+      {
+        "cycles": 178685,
+        "pixels": 3095223749,
+        "audio": 3525363930,
+        "samples": 533,
+        "nonzero": 533
+      }
+    ],
+    "state_bytes": 25672,
+    "fresh_relocated": true
+  },
+  {
+    "case": "m23p",
+    "mapper": 23,
+    "pal": 1,
+    "first": [
+      {
+        "cycles": 33248,
+        "pixels": 3095223749,
+        "audio": 2336355966,
+        "samples": 631,
+        "nonzero": 631
+      },
+      {
+        "cycles": 66497,
+        "pixels": 3095223749,
+        "audio": 2406403220,
+        "samples": 640,
+        "nonzero": 640
+      },
+      {
+        "cycles": 99743,
+        "pixels": 3095223749,
+        "audio": 2434138658,
+        "samples": 640,
+        "nonzero": 640
+      }
+    ],
+    "replay": [
+      {
+        "cycles": 132992,
+        "pixels": 3095223749,
+        "audio": 3136844581,
+        "samples": 640,
+        "nonzero": 640
+      },
+      {
+        "cycles": 166238,
+        "pixels": 3095223749,
+        "audio": 3137236316,
+        "samples": 640,
+        "nonzero": 640
+      },
+      {
+        "cycles": 199487,
+        "pixels": 3095223749,
+        "audio": 231184501,
+        "samples": 640,
+        "nonzero": 640
+      }
+    ],
+    "state_bytes": 25672,
+    "fresh_relocated": true
+  },
+  {
+    "case": "m24n",
+    "mapper": 24,
+    "pal": 0,
+    "first": [
+      {
+        "cycles": 29783,
+        "pixels": 3095223749,
+        "audio": 4173292626,
+        "samples": 524,
+        "nonzero": 524
+      },
+      {
+        "cycles": 59564,
+        "pixels": 3095223749,
+        "audio": 3825600514,
+        "samples": 533,
+        "nonzero": 533
+      },
+      {
+        "cycles": 89342,
+        "pixels": 3095223749,
+        "audio": 3133190616,
+        "samples": 532,
+        "nonzero": 532
+      }
+    ],
+    "replay": [
+      {
+        "cycles": 119123,
+        "pixels": 3095223749,
+        "audio": 3510592068,
+        "samples": 533,
+        "nonzero": 533
+      },
+      {
+        "cycles": 148904,
+        "pixels": 3095223749,
+        "audio": 2696197676,
+        "samples": 532,
+        "nonzero": 532
+      },
+      {
+        "cycles": 178685,
+        "pixels": 3095223749,
+        "audio": 4026047692,
+        "samples": 533,
+        "nonzero": 533
+      }
+    ],
+    "state_bytes": 25718,
+    "fresh_relocated": true
+  },
+  {
+    "case": "m24p",
+    "mapper": 24,
+    "pal": 1,
+    "first": [
+      {
+        "cycles": 33248,
+        "pixels": 3095223749,
+        "audio": 196574167,
+        "samples": 631,
+        "nonzero": 631
+      },
+      {
+        "cycles": 66497,
+        "pixels": 3095223749,
+        "audio": 1683872224,
+        "samples": 640,
+        "nonzero": 640
+      },
+      {
+        "cycles": 99743,
+        "pixels": 3095223749,
+        "audio": 882715475,
+        "samples": 640,
+        "nonzero": 640
+      }
+    ],
+    "replay": [
+      {
+        "cycles": 132992,
+        "pixels": 3095223749,
+        "audio": 2946366346,
+        "samples": 640,
+        "nonzero": 640
+      },
+      {
+        "cycles": 166238,
+        "pixels": 3095223749,
+        "audio": 133502733,
+        "samples": 640,
+        "nonzero": 640
+      },
+      {
+        "cycles": 199487,
+        "pixels": 3095223749,
+        "audio": 2340262110,
+        "samples": 640,
+        "nonzero": 640
+      }
+    ],
+    "state_bytes": 25718,
+    "fresh_relocated": true
+  },
+  {
+    "case": "m25n",
+    "mapper": 25,
+    "pal": 0,
+    "first": [
+      {
+        "cycles": 29783,
+        "pixels": 3095223749,
+        "audio": 906514474,
+        "samples": 524,
+        "nonzero": 524
+      },
+      {
+        "cycles": 59564,
+        "pixels": 3095223749,
+        "audio": 2739752679,
+        "samples": 533,
+        "nonzero": 533
+      },
+      {
+        "cycles": 89342,
+        "pixels": 3095223749,
+        "audio": 2298635768,
+        "samples": 532,
+        "nonzero": 532
+      }
+    ],
+    "replay": [
+      {
+        "cycles": 119123,
+        "pixels": 3095223749,
+        "audio": 1331653645,
+        "samples": 533,
+        "nonzero": 533
+      },
+      {
+        "cycles": 148904,
+        "pixels": 3095223749,
+        "audio": 2190587489,
+        "samples": 532,
+        "nonzero": 532
+      },
+      {
+        "cycles": 178685,
+        "pixels": 3095223749,
+        "audio": 3525363930,
+        "samples": 533,
+        "nonzero": 533
+      }
+    ],
+    "state_bytes": 25672,
+    "fresh_relocated": true
+  },
+  {
+    "case": "m25p",
+    "mapper": 25,
+    "pal": 1,
+    "first": [
+      {
+        "cycles": 33248,
+        "pixels": 3095223749,
+        "audio": 2336355966,
+        "samples": 631,
+        "nonzero": 631
+      },
+      {
+        "cycles": 66497,
+        "pixels": 3095223749,
+        "audio": 2406403220,
+        "samples": 640,
+        "nonzero": 640
+      },
+      {
+        "cycles": 99743,
+        "pixels": 3095223749,
+        "audio": 2434138658,
+        "samples": 640,
+        "nonzero": 640
+      }
+    ],
+    "replay": [
+      {
+        "cycles": 132992,
+        "pixels": 3095223749,
+        "audio": 3136844581,
+        "samples": 640,
+        "nonzero": 640
+      },
+      {
+        "cycles": 166238,
+        "pixels": 3095223749,
+        "audio": 3137236316,
+        "samples": 640,
+        "nonzero": 640
+      },
+      {
+        "cycles": 199487,
+        "pixels": 3095223749,
+        "audio": 231184501,
+        "samples": 640,
+        "nonzero": 640
+      }
+    ],
+    "state_bytes": 25672,
+    "fresh_relocated": true
+  },
+  {
+    "case": "m26n",
+    "mapper": 26,
+    "pal": 0,
+    "first": [
+      {
+        "cycles": 29783,
+        "pixels": 3095223749,
+        "audio": 4173292626,
+        "samples": 524,
+        "nonzero": 524
+      },
+      {
+        "cycles": 59564,
+        "pixels": 3095223749,
+        "audio": 3825600514,
+        "samples": 533,
+        "nonzero": 533
+      },
+      {
+        "cycles": 89342,
+        "pixels": 3095223749,
+        "audio": 3133190616,
+        "samples": 532,
+        "nonzero": 532
+      }
+    ],
+    "replay": [
+      {
+        "cycles": 119123,
+        "pixels": 3095223749,
+        "audio": 3510592068,
+        "samples": 533,
+        "nonzero": 533
+      },
+      {
+        "cycles": 148904,
+        "pixels": 3095223749,
+        "audio": 2696197676,
+        "samples": 532,
+        "nonzero": 532
+      },
+      {
+        "cycles": 178685,
+        "pixels": 3095223749,
+        "audio": 4026047692,
+        "samples": 533,
+        "nonzero": 533
+      }
+    ],
+    "state_bytes": 25718,
+    "fresh_relocated": true
+  },
+  {
+    "case": "m26p",
+    "mapper": 26,
+    "pal": 1,
+    "first": [
+      {
+        "cycles": 33248,
+        "pixels": 3095223749,
+        "audio": 196574167,
+        "samples": 631,
+        "nonzero": 631
+      },
+      {
+        "cycles": 66497,
+        "pixels": 3095223749,
+        "audio": 1683872224,
+        "samples": 640,
+        "nonzero": 640
+      },
+      {
+        "cycles": 99743,
+        "pixels": 3095223749,
+        "audio": 882715475,
+        "samples": 640,
+        "nonzero": 640
+      }
+    ],
+    "replay": [
+      {
+        "cycles": 132992,
+        "pixels": 3095223749,
+        "audio": 2946366346,
+        "samples": 640,
+        "nonzero": 640
+      },
+      {
+        "cycles": 166238,
+        "pixels": 3095223749,
+        "audio": 133502733,
+        "samples": 640,
+        "nonzero": 640
+      },
+      {
+        "cycles": 199487,
+        "pixels": 3095223749,
+        "audio": 2340262110,
+        "samples": 640,
+        "nonzero": 640
+      }
+    ],
+    "state_bytes": 25718,
+    "fresh_relocated": true
+  },
+  {
+    "case": "m68n",
+    "mapper": 68,
+    "pal": 0,
+    "first": [
+      {
+        "cycles": 29783,
+        "pixels": 3095223749,
+        "audio": 906514474,
+        "samples": 524,
+        "nonzero": 524
+      },
+      {
+        "cycles": 59564,
+        "pixels": 3095223749,
+        "audio": 2739752679,
+        "samples": 533,
+        "nonzero": 533
+      },
+      {
+        "cycles": 89342,
+        "pixels": 3095223749,
+        "audio": 2298635768,
+        "samples": 532,
+        "nonzero": 532
+      }
+    ],
+    "replay": [
+      {
+        "cycles": 119123,
+        "pixels": 3095223749,
+        "audio": 1331653645,
+        "samples": 533,
+        "nonzero": 533
+      },
+      {
+        "cycles": 148904,
+        "pixels": 3095223749,
+        "audio": 2190587489,
+        "samples": 532,
+        "nonzero": 532
+      },
+      {
+        "cycles": 178685,
+        "pixels": 3095223749,
+        "audio": 3525363930,
+        "samples": 533,
+        "nonzero": 533
+      }
+    ],
+    "state_bytes": 25647,
+    "fresh_relocated": true
+  },
+  {
+    "case": "m68p",
+    "mapper": 68,
+    "pal": 1,
+    "first": [
+      {
+        "cycles": 33248,
+        "pixels": 3095223749,
+        "audio": 2336355966,
+        "samples": 631,
+        "nonzero": 631
+      },
+      {
+        "cycles": 66497,
+        "pixels": 3095223749,
+        "audio": 2406403220,
+        "samples": 640,
+        "nonzero": 640
+      },
+      {
+        "cycles": 99743,
+        "pixels": 3095223749,
+        "audio": 2434138658,
+        "samples": 640,
+        "nonzero": 640
+      }
+    ],
+    "replay": [
+      {
+        "cycles": 132992,
+        "pixels": 3095223749,
+        "audio": 3136844581,
+        "samples": 640,
+        "nonzero": 640
+      },
+      {
+        "cycles": 166238,
+        "pixels": 3095223749,
+        "audio": 3137236316,
+        "samples": 640,
+        "nonzero": 640
+      },
+      {
+        "cycles": 199487,
+        "pixels": 3095223749,
+        "audio": 231184501,
+        "samples": 640,
+        "nonzero": 640
+      }
+    ],
+    "state_bytes": 25647,
+    "fresh_relocated": true
+  },
+  {
+    "case": "m69n",
+    "mapper": 69,
+    "pal": 0,
+    "first": [
+      {
+        "cycles": 29783,
+        "pixels": 3095223749,
+        "audio": 3666113505,
+        "samples": 524,
+        "nonzero": 524
+      },
+      {
+        "cycles": 59564,
+        "pixels": 3095223749,
+        "audio": 1940543156,
+        "samples": 533,
+        "nonzero": 533
+      },
+      {
+        "cycles": 89342,
+        "pixels": 3095223749,
+        "audio": 1658806931,
+        "samples": 532,
+        "nonzero": 532
+      }
+    ],
+    "replay": [
+      {
+        "cycles": 119123,
+        "pixels": 3095223749,
+        "audio": 2687258057,
+        "samples": 533,
+        "nonzero": 533
+      },
+      {
+        "cycles": 148904,
+        "pixels": 3095223749,
+        "audio": 1426325141,
+        "samples": 532,
+        "nonzero": 532
+      },
+      {
+        "cycles": 178685,
+        "pixels": 3095223749,
+        "audio": 2756948210,
+        "samples": 533,
+        "nonzero": 533
+      }
+    ],
+    "state_bytes": 25703,
+    "fresh_relocated": true
+  },
+  {
+    "case": "m69p",
+    "mapper": 69,
+    "pal": 1,
+    "first": [
+      {
+        "cycles": 33248,
+        "pixels": 3095223749,
+        "audio": 2446096916,
+        "samples": 631,
+        "nonzero": 631
+      },
+      {
+        "cycles": 66497,
+        "pixels": 3095223749,
+        "audio": 3160113020,
+        "samples": 640,
+        "nonzero": 640
+      },
+      {
+        "cycles": 99743,
+        "pixels": 3095223749,
+        "audio": 4194849861,
+        "samples": 640,
+        "nonzero": 640
+      }
+    ],
+    "replay": [
+      {
+        "cycles": 132992,
+        "pixels": 3095223749,
+        "audio": 3756736293,
+        "samples": 640,
+        "nonzero": 640
+      },
+      {
+        "cycles": 166238,
+        "pixels": 3095223749,
+        "audio": 939425771,
+        "samples": 640,
+        "nonzero": 640
+      },
+      {
+        "cycles": 199487,
+        "pixels": 3095223749,
+        "audio": 3041342747,
+        "samples": 640,
+        "nonzero": 640
+      }
+    ],
+    "state_bytes": 25703,
+    "fresh_relocated": true
+  },
+  {
+    "case": "m85n",
+    "mapper": 85,
+    "pal": 0,
+    "first": [
+      {
+        "cycles": 29783,
+        "pixels": 3095223749,
+        "audio": 3820696200,
+        "samples": 524,
+        "nonzero": 524
+      },
+      {
+        "cycles": 59564,
+        "pixels": 3095223749,
+        "audio": 611161385,
+        "samples": 533,
+        "nonzero": 533
+      },
+      {
+        "cycles": 89342,
+        "pixels": 3095223749,
+        "audio": 1831863266,
+        "samples": 532,
+        "nonzero": 532
+      }
+    ],
+    "replay": [
+      {
+        "cycles": 119123,
+        "pixels": 3095223749,
+        "audio": 1766875649,
+        "samples": 533,
+        "nonzero": 533
+      },
+      {
+        "cycles": 148904,
+        "pixels": 3095223749,
+        "audio": 975442308,
+        "samples": 532,
+        "nonzero": 532
+      },
+      {
+        "cycles": 178685,
+        "pixels": 3095223749,
+        "audio": 2519823687,
+        "samples": 533,
+        "nonzero": 533
+      }
+    ],
+    "state_bytes": 27278,
+    "fresh_relocated": true
+  },
+  {
+    "case": "m85p",
+    "mapper": 85,
+    "pal": 1,
+    "first": [
+      {
+        "cycles": 33248,
+        "pixels": 3095223749,
+        "audio": 1733158219,
+        "samples": 631,
+        "nonzero": 631
+      },
+      {
+        "cycles": 66497,
+        "pixels": 3095223749,
+        "audio": 35288866,
+        "samples": 640,
+        "nonzero": 640
+      },
+      {
+        "cycles": 99743,
+        "pixels": 3095223749,
+        "audio": 1373026185,
+        "samples": 640,
+        "nonzero": 640
+      }
+    ],
+    "replay": [
+      {
+        "cycles": 132992,
+        "pixels": 3095223749,
+        "audio": 2929742097,
+        "samples": 640,
+        "nonzero": 640
+      },
+      {
+        "cycles": 166238,
+        "pixels": 3095223749,
+        "audio": 4149528988,
+        "samples": 640,
+        "nonzero": 640
+      },
+      {
+        "cycles": 199487,
+        "pixels": 3095223749,
+        "audio": 3679421867,
+        "samples": 640,
+        "nonzero": 640
+      }
+    ],
+    "state_bytes": 27278,
+    "fresh_relocated": true
+  }
+]

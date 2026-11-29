@@ -1,6 +1,6 @@
 # Cartridge formats and compatibility
 
-Included in **0.8.13 Beta**. Native, ARM and bounded physical bank/state/cleanup
+Included in **0.8.14 Beta**. Native, ARM and bounded physical bank/state/cleanup
 checks pass. Broader game, controller and listening coverage remains ongoing;
 no new FPS or audio-quality improvement is claimed.
 
@@ -8,8 +8,8 @@ no new FPS or audio-quality improvement is claimed.
 
 - NES 2.0 PRG/CHR size fields, including bounded exponent encoding; mapper and
   submapper IDs; explicit volatile/battery RAM; authoritative PAL/NTSC timing.
-- Integrated mapper IDs: 0, 1, 2, 3, 4, 5, 7, 11, **34**, 66, **71**, 78 and 90.
-  The bold IDs are new in 0.8.13; [board details](discrete-boards.md). Mapper 78 accepts explicit submappers 1 and 3.
+- Integrated mapper IDs: 0, 1, 2, 3, 4, 5, 7, 9, 10, 11, 19, 21–26, 34, 66, 68, 69, 71, 78, 85 and 90.
+  [New board families and limits](extended-mappers.md). Mapper 78 accepts explicit submappers 1 and 3.
 - Mappers 2/3/7/11 apply submapper 1 without bus conflicts and submapper 2
   with AND bus conflicts. Submapper 0 retains the board default. GxROM/66
   uses AND conflicts. AxROM writes begin at $8000.
@@ -39,7 +39,7 @@ compatibility with every game using it.
 
 ## Verification
 
-[Current 0.8.13 checks](validation/release-0813/README.md). The physical results
+[Current 0.8.14 checks](validation/release-0814/README.md). The physical results
 below describe the original 0.8.12 integration unless explicitly stated otherwise.
 
 Rebuild in a new output directory:
