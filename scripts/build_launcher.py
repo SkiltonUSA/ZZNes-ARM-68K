@@ -5,10 +5,15 @@ from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 def main():
  parser=argparse.ArgumentParser(description=__doc__)
+ parser.add_argument('--output-dir',type=Path,help='Isolated output within this checkout .context')
  parser.add_argument('--probe',choices=['640x480','800x600','1024x768'])
  parser.add_argument('--capture-seconds',type=int,default=0,choices=range(61))
  args=parser.parse_args()
  m=json.loads((ROOT/'docs/current-build.json').read_text());out=ROOT/'.context/launcher-build';lib=out/'library';snapshot=ROOT/m['library_snapshot_dir']
+ if args.output_dir:
+  out=args.output_dir.resolve()
+  if not out.is_relative_to(ROOT/'.context'):parser.error('Output must be within .context')
+  lib=out/'library'
  if lib.exists():shutil.rmtree(lib)
  shutil.copytree(snapshot/'build-inputs',lib)
  for header in (snapshot/'source').glob('*.h'):shutil.copy2(header,lib/header.name)

@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.0 Beta
+
+- Versioned Beta launcher and signed offline AmiPkg release; validated emulation players are retained byte-for-byte and identified separately.
+- Include current README, licence, credits, changelog and documented compatibility limits. Existing settings, games and saves are preserved.
+
+
 ## 0.8.14 Beta
 
 - Integrate mapper IDs 9, 10, 19, 21, 22, 23, 24, 25, 26, 68, 69 and 85.

@@ -1,12 +1,15 @@
-# ZZNES — 0.8.14 Beta
+# ZZNES — 1.0.0 Beta
 
 <!-- current-release -->
 
+**1.0.0 Beta:** refreshed launcher and signed AmiPkg installation. Validated player binaries are retained unchanged with their original build IDs; [package identities](docs/installer-refresh-inputs.json) record their hashes. Known compatibility and experimental-feature limits still apply.
+
+
 [Remaining work and validation limits](docs/nes-roadmap.md). Historical results retain their tested build labels.
 
-## Current release — 0.8.14 Beta
+## Current release — 1.0.0 Beta
 
-[Download the AmiPkg installer](https://github.com/SkiltonUSA/ZZNes-ARM-68K/releases/tag/v0.8.14-beta) · [Changes and installation](docs/release-notes.md)
+[Download the AmiPkg installer](https://github.com/SkiltonUSA/ZZNes-ARM-68K/releases/tag/v1.0.0-beta) · [Changes and installation](docs/release-notes.md)
 
 - Bounded NES 2.0 and UNIF import, including ZIPs; originals are preserved. [Cartridge formats](docs/cartridge-formats.md).
 - Add MMC2/MMC4, Namco 163, Konami VRC2/4/6/7 and Sunsoft 4/FME-7 mapper families. [Scope and remaining board limits](docs/extended-mappers.md).
@@ -30,13 +33,13 @@ files, controls, display coordination and batched AHI audio.
 
 This beta needs **48 MiB of allocatable ZZ9000 RAM**, plus display and AmigaOS memory.
 
-**[Download 0.8.14 Beta — AmiPkg installer](https://github.com/SkiltonUSA/ZZNes-ARM-68K/releases/tag/v0.8.14-beta)** ·
+**[Download 1.0.0 Beta — AmiPkg installer](https://github.com/SkiltonUSA/ZZNes-ARM-68K/releases/tag/v1.0.0-beta)** ·
 [Installation](docs/package-manager.md) · [User guide](docs/current-guide.md) ·
 [Changes](CHANGELOG.md) · [Interface gallery](docs/current-interface.md)
 
 **Retained audio improvements:** corrected audio transfer, faster high-quality synthesis and compatible save states. [Sound fix and measurements](docs/audio-synthesis.md).
 
-Published app version: **0.8.14-dev**.
+Published app version: **1.0.0 Beta**.
 
 **0.8.8 Beta** fixes stale PCM samples that caused instrument distortion. New games use high-quality audio; existing saves retain their original synthesis mode. [Save compatibility](docs/audio-states.md).
 

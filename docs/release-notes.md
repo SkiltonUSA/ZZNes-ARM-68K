@@ -1,13 +1,11 @@
-# ZZNES 0.8.14 Beta
+# ZZNES 1.0.0 Beta
 
-Application and AmiPkg version: **0.8.14-dev**.
+Application version: **1.0.0 Beta**. AmiPkg: **1.0.0-beta**.
 
-Adds twelve mapper IDs covering MMC2/MMC4, Namco, Konami VRC and Sunsoft boards,
-with bank/IRQ handling, expansion-audio state and battery persistence.
-[Features and limits](extended-mappers.md) · [Validation](validation/release-0814/README.md).
+This release refreshes the launcher and installation package. Recorded emulation players and defaults are retained; no new performance gain or complete compatibility is claimed. Player build IDs and hashes are recorded in [package identities](installer-refresh-inputs.json).
 
-Extract the AmiPkg LHA and open Install. Close ZZNES before upgrading. Existing
-settings, ROMs and saves are preserved. The archive includes README, credits and
-licence information; dependency checks run before installation.
+Close the application before updating. Run Install and choose the application drawer. The signed offline installer checks dependencies and preserves existing settings, media and saves. It does not change firmware or automatically apply overclocking.
 
-[Full changelog](../CHANGELOG.md) · [Installation](package-manager.md).
+Every component and installer includes `readme.txt`, `licence.txt` and `about.txt`. See the main README for requirements, supported features and setup links.
+
+[Outstanding work and compatibility limits](nes-roadmap.md) · [Release process](release-process.md).

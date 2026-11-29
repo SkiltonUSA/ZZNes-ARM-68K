@@ -1,0 +1,11 @@
+{
+  "ZZNES-1.0.0-beta-amipkg.lha": {
+    "native_signature_and_tamper_rejection": true,
+    "recipes_preserved": true,
+    "retained_executables": 5,
+    "component_member_counts": {
+      "zznes": 40
+    },
+    "sha256": "2743072c8f5305a68a3f3d8bafc3e40ff492ea2a42cfba1f36f67a202f5dc9c3"
+  }
+}

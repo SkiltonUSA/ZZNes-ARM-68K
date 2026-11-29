@@ -1,6 +1,6 @@
 # ZZNES remaining work
 
-Current release: **0.8.14 Beta**. [Features](../README.md),
+Current release: **1.0.0 Beta**. [Features](../README.md),
 [validation](validation/release-0814/README.md), [board limits](cartridge-formats.md).
 
 ## Completed in this round

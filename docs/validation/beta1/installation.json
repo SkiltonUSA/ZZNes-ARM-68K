@@ -1,0 +1,16 @@
+{
+  "application_version": "1.0.0 Beta",
+  "installer_sha256": "2743072c8f5305a68a3f3d8bafc3e40ff492ea2a42cfba1f36f67a202f5dc9c3",
+  "fresh_repeat_production": true,
+  "configuration_preserved": true,
+  "checked_files": {
+    "Install-Scanlines": "cf300fb5169aefd224205fa14feaf79eac18c933ecc37300e5250ae8205ed00a",
+    "README.md": "ec4e1b878144c2913443c4355e822786c393c4f17c7d9bed6563743e8d3def77",
+    "Scanlines/Source/vendor/README.md": "deb29b7119d49bcac7bd2aeeeb34a3bb833854f27f5b0c14a37fdc17c6e48dfe",
+    "Scanlines/ZZScanlines": "973a23c9bf0a867cba8fe8ed069baeaf90a632ac47ed32a7f5635197492e5757",
+    "Scanlines/ZZScanlinesGUI": "5eeabbb5a691ee5d6c99e134b9e5909599415f2a6d35961c4f2150f158d0cedd",
+    "ZZClock": "b0ab72855e3e1aa9e5a9cf072ff3f7e2892b70f4b2b7193f000ff26381edf4d0",
+    "ZZFceux-ui": "d23c0601e0ba88a9bd343169e4338927d499b76722de65e9973b402bc123822d",
+    "ZZNES": "60417c6b7ebd98ed8763ad430865681816902de3df985a11c73d5ace307cc506"
+  }
+}
