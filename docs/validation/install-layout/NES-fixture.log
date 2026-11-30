@@ -1,0 +1,23 @@
+[OK]
+SD032G:Dev/AppLayout/TestNES/States -> SD032G:Dev/AppLayout/TestNES/Support/States
+SD032G:Dev/AppLayout/TestNES/PackageManager -> SD032G:Dev/AppLayout/TestNES/Support/PackageManager
+SD032G:Dev/AppLayout/TestNES/Library.cfg -> SD032G:Dev/AppLayout/TestNES/Support/Config/Library.cfg
+SD032G:Dev/AppLayout/TestNES/LICENSE-test -> SD032G:Dev/AppLayout/TestNES/Support/Licenses/LICENSE-test
+CHECK: 4 moves, no files changed.
+SD032G:Dev/AppLayout/TestNES/States -> SD032G:Dev/AppLayout/TestNES/Support/States
+SD032G:Dev/AppLayout/TestNES/PackageManager -> SD032G:Dev/AppLayout/TestNES/Support/PackageManager
+SD032G:Dev/AppLayout/TestNES/Library.cfg -> SD032G:Dev/AppLayout/TestNES/Support/Config/Library.cfg
+SD032G:Dev/AppLayout/TestNES/LICENSE-test -> SD032G:Dev/AppLayout/TestNES/Support/Licenses/LICENSE-test
+Layout complete: 4 moves; ROM/media paths retained.
+Organised layout already installed.
+CHECK=0
+MIGRATE=0
+REPEAT=0
+settings-preserved
+media-preserved
+state-preserved
+receipt-preserved
+Directory "SD032G:Dev/AppLayout/TestNES" on Saturday 04-Feb-78
+ROMs                            Dir ----rwed Today     23:06:14
+Support                         Dir ----rwed Today     23:06:14
+2 directories - 4 blocks used

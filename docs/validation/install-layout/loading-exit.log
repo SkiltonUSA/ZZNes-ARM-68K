@@ -1,0 +1,104 @@
+Screens (2):
+
+  ZZFceux fullscreen  320x240  8bpp  LORES  @83D2EF0
+  Workbench Screen  1920x800  8bpp  LORES  @90DEA68
+Windows on screen @83D2EF0 (1):
+
+  ZZFceux fullscreen - Q/Esc quits  pos=(0,0)  size=320x240  @832D224
+[OK]
+OWNED amiga=50000040 arm_candidate=101f0040 size=50331648 nonce=015f0d8f
+BOOTSTRAP amiga=40672800 arm=00862800 (P96 allocated/locked)
+MAP status=4d415031 SCTLR=08c50878 MIDR=413fc090 MPIDR=80000001
+MAPPING PASS (eight nonce-derived words)
+ARM ready=41524d31 SCTLR=08c5187d MIDR=413fc090 MPIDR=80000001
+REGION NTSC period_us=16639
+CARTRIDGE mapper=5 submapper=0 PRG=262144 CHR=131072 battery=0
+STAGE ROM published; initializing core
+STAGE core initialized; calibrating clock
+STAGE opening display
+FULLSCREEN_BITMAP allocated=080e23fc screen=083d2fa8 width=320 height=240 allocated_height=720 screen_height=720 on_board=1/1 memory=0a100364/40d26580 pitch=1280/1280
+FULLSCREEN mode=50031303 native_format=9 depth=32 slots=3 geometry=320x240 NES=256x240
+SCANLINE_BACKEND window=0 hardware=1 software=0 parity=0
+BUFFERS pixels=00000000 indices=08f61bc4 legacy_host=0
+JOYSTICK available=1 port=1; red=A blue=B green=Select play=Start
+AUDIO task: per-app AHI mode=0002000e mix=22030; three immutable buffers
+PLAYER FCEUX CPU/old PPU/APU, auto-region 32kHz HQ default; saves retain synthesis; P pause, M mute, Q/Esc quit; bounded picture omission; every core/APU frame retained
+ZZFCEUX START ROM=SD032G:Emulator/ZZNES/ROMs/Castlevania3 US.nes bytes=393232 timer_hz=399438393 core_only=0
+FRAME n=1 cycles=29782 core_hash=b87d5dc5 output_hash=3fde1dc5 cpu_ppu_us=6832
+FRAME n=600 cycles=17868302 core_hash=6508c9a4 output_hash=811c9dc5 cpu_ppu_us=10015
+FRAME n=1200 cycles=35736604 core_hash=f624b327 output_hash=811c9dc5 cpu_ppu_us=9720
+FRAME n=1800 cycles=53604903 core_hash=68c27178 output_hash=811c9dc5 cpu_ppu_us=9868
+FRAME n=2400 cycles=71473202 core_hash=c866e00a output_hash=811c9dc5 cpu_ppu_us=9824
+FULLSCREEN_END queued=2233 flips=2233 pending=-1 ack_wait_us=23623862 fault=0
+AUDIO_OUTPUT mode=0002000e mix=22030 callbacks=897 silence_queued=2 starvations=0
+AUDIO_TASK queued=1428573 submitted=1428573 completed=1428573 highwater=9 error=0 stopped=1
+AUDIO_END samples=1428573 gaps=0
+PRESENT_OPTIONS window=0 scanlines=1 fps=0 optimised=1 neon_frames=2233
+STAGE closing frontend; requesting ARM return next
+ZZFCEUX END exit=0 frames=2683 elapsed_us=45757694 core_total_us=26369339 output_hash=811c9dc5
+DIRECT_END challenges=2233 verified_frames=1 copy_us=4095721
+PLAYER_PROFILE audio_prepare_us=2983207 flip_drain_us=2954677 audio_wait_us=72141 audio_copy_us=1043029 audio_send_us=0
+ARM_REQUEST_PROFILE frame_us=27567539 present_us=5085393
+PRESENT_PROFILE pre_us=528246 request_us=5932634 post_us=734830
+FRAME_TIMING stage=0 count=2624 mean_us=10885 max_us=51302 bins=0,0,2606,9,8,1
+FRAME_TIMING stage=1 count=2623 mean_us=1118 max_us=16121 bins=1613,997,13,0,0,0
+FRAME_TIMING stage=2 count=2623 mean_us=1134 max_us=39208 bins=1960,638,24,0,0,1
+FRAME_TIMING stage=3 count=2185 mean_us=3152 max_us=11525 bins=0,2182,3,0,0,0
+FRAME_TIMING stage=4 count=2623 mean_us=16579 max_us=66718 bins=0,0,1829,605,181,8
+FRAME_TIMING stage=5 count=2186 mean_us=19981 max_us=84923 bins=0,0,1563,323,167,133
+INPUT_PROFILE changes=0
+JOYSTICK_END polls=2683 active=0 last_type=10000000
+AUDIO_IO_PROFILE send_us=0 waitio_us=0
+WAIT_PROFILE kind=0 calls=0 requested_us=0 actual_us=0 max_us=0
+WAIT_PROFILE kind=1 calls=12 requested_us=12000 actual_us=20199 max_us=3975
+WAIT_PROFILE kind=2 calls=0 requested_us=0 actual_us=0 max_us=0
+WAIT_PROFILE kind=3 calls=0 requested_us=0 actual_us=0 max_us=0
+WAIT_PROFILE kind=4 calls=0 requested_us=0 actual_us=0 max_us=0
+WAIT_PROFILE kind=5 calls=0 requested_us=0 actual_us=0 max_us=0
+PROFILE frames=2683 request_us=29104338 copy_us=0 colour_us=0 draw_us=7821102 waits=12
+EXIT epilogue=52455431 cache_echoes=0 rounds=0
+CACHE original=08c50878 running=08c5187d restored=08c50878
+MMU_RESTORE phase=3 register_mismatches=00000000 cpsr_control=1d3 expected=1d3 ttbr=10244000 ccsidr=701fe019 witness_bad=0 mailbox_rounds=4920
+REGISTER n=0 original=08c50878 restored=08c50878
+REGISTER n=1 original=00000000 restored=00000000
+REGISTER n=2 original=02000000 restored=02000000
+REGISTER n=3 original=00000000 restored=00000000
+REGISTER n=4 original=00000000 restored=00000000
+REGISTER n=5 original=00000001 restored=00000001
+REGISTER n=6 original=600f01d3 restored=600f01d3
+REGISTER n=7 original=00000006 restored=00000006
+REGISTER n=8 original=00001000 restored=00001000
+REGISTER n=9 original=00098aa4 restored=00098aa4
+REGISTER n=10 original=44e048e0 restored=44e048e0
+REGISTER n=11 original=00000000 restored=00000000
+REGISTER n=12 original=00000001 restored=00000001
+REGISTER n=13 original=72360000 restored=72360000
+SCANLINE_BACKEND released: hardware=0
+LAUNCHER exit=0; owned memory released
+[OK] (no output)
+Public Message Ports (24):
+  TSPORT
+  WORKBENCH
+  ToolsDaemon 2.1a © Nico François
+  DEFICONS
+  REXX
+  AREXX
+  MagicMenu
+  SIXIES.BRIDGE.NETWATCH
+  AssignWedge.port
+  TuringStats.1
+  HIDCTRL.1
+  NewMeter
+  POPO.1
+  ZZTemperature.1
+  ZZScanlines.Menu.1
+  ROADIE
+  TCP/IP Control
+  QDock
+  AMIGABRIDGE
+  ZZNES_LIBRARY
+  ZZNES.1
+  ConClip.rendezvous
+  lowlevel.library
+  deficons
+CLEAN RETURN VERIFIED

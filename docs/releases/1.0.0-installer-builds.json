@@ -1,0 +1,30 @@
+{
+  "application_version": "1.0.0 Beta",
+  "package_version": "1.0.0-beta",
+  "launcher_sha256": "60417c6b7ebd98ed8763ad430865681816902de3df985a11c73d5ace307cc506",
+  "previous_release": "v0.8.14-beta",
+  "base_installer_sha256": "6489b63baebdeb820ad8763f44203dbb87359feafa5250778b8cdb5ede063641",
+  "retained_executables": {
+    "ZZNES/Install-Scanlines": "cf300fb5169aefd224205fa14feaf79eac18c933ecc37300e5250ae8205ed00a",
+    "ZZNES/Scanlines/ZZScanlines": "973a23c9bf0a867cba8fe8ed069baeaf90a632ac47ed32a7f5635197492e5757",
+    "ZZNES/Scanlines/ZZScanlinesGUI": "5eeabbb5a691ee5d6c99e134b9e5909599415f2a6d35961c4f2150f158d0cedd",
+    "ZZNES/ZZClock": "b0ab72855e3e1aa9e5a9cf072ff3f7e2892b70f4b2b7193f000ff26381edf4d0",
+    "ZZNES/ZZFceux-ui": "d23c0601e0ba88a9bd343169e4338927d499b76722de65e9973b402bc123822d"
+  },
+  "player_policy": "Exact validated runtime executables retained. Their original embedded versions remain distinct from the current launcher/package version.",
+  "release_tag": "v1.0.0-beta",
+  "launcher_member": "ZZNES/ZZNES",
+  "readme_member": "ZZNES/README.md",
+  "replacements": {
+    "zznes": {
+      "ZZNES/CHANGELOG.md": "314da098f802023b7d5a107cb192a22a72c42003ade6fd37f0c83c1ae80d7341",
+      "ZZNES/Changes.md": "314da098f802023b7d5a107cb192a22a72c42003ade6fd37f0c83c1ae80d7341",
+      "ZZNES/README.md": "ec4e1b878144c2913443c4355e822786c393c4f17c7d9bed6563743e8d3def77",
+      "ZZNES/ReadMe.txt": "ec4e1b878144c2913443c4355e822786c393c4f17c7d9bed6563743e8d3def77",
+      "ZZNES/Release-notes.md": "30662d0fea4e392a761f7745436cd9f3bab89fc901978af5bfa8616e0f286267",
+      "ZZNES/Version.txt": "d9532ba3f5d418c9be9fa02ee04878201071ac50a13711ce45c25bff4f9e226e",
+      "ZZNES/ZZNES": "60417c6b7ebd98ed8763ad430865681816902de3df985a11c73d5ace307cc506",
+      "ZZNES/Release-builds.json": "79cd2a2908ed7ca110c365caf16b5f03c3109a135c0faa25db85b4c69b53cd95"
+    }
+  }
+}

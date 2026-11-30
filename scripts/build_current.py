@@ -239,6 +239,9 @@ def main():
  if a.jit_registers:defs+=['CJ_BEGIN='+hex(jit_begin)]
  if a.audio_early:defs+=['EM_AUDIO_EARLY']
  run(cc+['-D'+d for d in defs]+['-I'+rel(stage)]+['-I'+rel(source/'amiga'/d)for d in ['mesen_nes','mesen_bench','arm_debug','arm_debug/zz9000']]+[rel(source/'amiga/arm_debug/zz9000/launcher.c'),rel(stage/'host.c'),rel(stage/'zip/puff.c'),'-lamiga','-o',rel(out/m['player'])])
+ if a.release_ax:
+  from prepare_install_layout import prepare as prepare_layout
+  prepare_layout(lib)
  for src,dst in [('launcher.c',m['console']),('icon.c','MakeIcon')]:run(cc+[rel(lib/src)]+([rel(lib/'zip/puff.c')]if src=='launcher.c'else[])+['-lamiga','-o',rel(out/dst)])
  if a.optimisation:
   from build_scanlines import build

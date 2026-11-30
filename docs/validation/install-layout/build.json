@@ -1,0 +1,24 @@
+{
+  "version": "1.0.1",
+  "scope": "Launcher, saved Workbench drawer view and installation paths; retained player/core binaries.",
+  "outputs": {
+    "ZZNES": "13a1387d19bafbc0ffdb14a7d8ee0950d5bd8bc45ac12b15902d7002f558b5bb",
+    "ZZDocIcons": "3b3545475df6eba00ecd163811bea9a627efe3f6135665a3b7885101a680dcad",
+    "ZZOrganize": "62e9ecba448e69f9e99e45e0d2688194621582e66e32a283609f82524d9a616d"
+  },
+  "status": "Installed production package: executable/document hashes and AmiPkg doctor pass; configuration hashes preserved.",
+  "installer_sha256": "302015c564d7320829211292ed70b224f5917ddf5ab131e9c164c9b51ada7acc",
+  "installed_files_verified": [
+    "Support/PackageManager/ZZDocIcons",
+    "Support/PackageManager/ZZOrganize",
+    "Support/Runtime/Install-Scanlines",
+    "Support/Runtime/Scanlines/ZZScanlines",
+    "Support/Runtime/Scanlines/ZZScanlinesGUI",
+    "Support/Runtime/ZZClock",
+    "Support/Runtime/ZZFceux-ui",
+    "ZZNES",
+    "licence.txt",
+    "readme.txt"
+  ],
+  "configuration_hashes_preserved": true
+}
