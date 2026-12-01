@@ -1,7 +1,7 @@
 # Current NES cartridge support
 
-This describes the rebuilt player packaged with **0.8.14 Beta**, not the entire
-imported FCEUX source tree. The executable identity is recorded in
+This describes the player introduced in **0.8.14 Beta** and retained in
+**1.0.0 Beta**, not the entire imported FCEUX source tree. The executable identity is recorded in
 [the installer manifest](installer-refresh-inputs.json).
 
 | Item | Current behaviour |

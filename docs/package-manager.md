@@ -1,6 +1,6 @@
 # ZZNES offline installer
 
-[Download 0.8.14 Beta](https://github.com/SkiltonUSA/ZZNes-ARM-68K/releases/tag/v0.8.14-beta). Choose `ZZNES-0.8.14-dev-amipkg.lha`. No ROMs, firmware or system libraries are included.
+[Download 1.0.0 Beta](https://github.com/SkiltonUSA/ZZNes-ARM-68K/releases/tag/v1.0.0-beta). Choose `ZZNES-1.0.0-beta-amipkg.lha`. No ROMs, firmware or system libraries are included.
 
 ## Install
 
@@ -66,8 +66,10 @@ provide complete rollback: retain backups when upgrading. The wrapper reruns
 the scanline installer because amipkg post-script failures are otherwise warnings.
 
 Earlier isolated A4000TX package tests established missing-tool installation and
-existing-tool preservation. Current release archive, signature, executable hashes
-and validation results are recorded in [release validation](validation/release-0813/README.md).
+existing-tool preservation. Those historical results are recorded in [0.8.13 validation](validation/release-0813/README.md).
+For the published 1.0.0 Beta package, use the [release notes](release-notes.md)
+and [package identities](installer-refresh-inputs.json); its validated players
+retain their original build IDs.
 
 ## Rebuild
 

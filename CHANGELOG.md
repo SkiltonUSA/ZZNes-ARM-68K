@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased — documentation only
+
+- Simplify the main README around installation, requirements, features and compatibility.
+- Correct the installer download to the published 1.0.0 Beta package.
+- Move historical performance and engineering notes to `docs/development-overview.md`.
+- Replace conflicting mapper and battery-save summaries with the current cartridge support guide.
+- No executable or release-archive changes; published archives retain the README snapshot from their release.
+
 ## 1.0.0 Beta
 
 - Versioned Beta launcher and signed offline AmiPkg release; validated emulation players are retained byte-for-byte and identified separately.
