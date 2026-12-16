@@ -19,3 +19,15 @@ again left all three sample files readable at their expected locations.
 - Installer SHA-256 `d66d8940e8db9cc30df89249b1b4531a2b1ac15a9a98d23bd0d427a7826e3225`
 - [Launcher and retained player identities](../../installer-refresh-inputs.json)
 - [Layout and performance measurements](../../sidebar-validation.md)
+
+## Production upgrade
+
+The upgrade from 1.0.1 completed with a clean AmiPkg doctor report.
+The installed launcher opened on Workbench and closed cleanly. The library
+checksum stayed unchanged through installation and the launcher check.
+
+The installed player ran **Castlevania III** in a window for 180 frames using a
+temporary copy of the cartridge. The runtime mapping check passed, registers
+were restored with zero mismatches and the allocation was released.
+This muted startup check covers launch and exit. Audio quality and longer
+gameplay sessions were outside its scope.
