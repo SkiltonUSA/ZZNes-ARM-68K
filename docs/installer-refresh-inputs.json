@@ -1,7 +1,7 @@
 {
-  "application_version": "1.0.1 Beta",
-  "package_version": "1.0.1-beta",
-  "launcher_sha256": "13a1387d19bafbc0ffdb14a7d8ee0950d5bd8bc45ac12b15902d7002f558b5bb",
+  "application_version": "1.0.2 Beta",
+  "package_version": "1.0.2-beta",
+  "launcher_sha256": "1906066cb99a0bc6fede41e6fde09540a50b94f7395b5c2861509976c5ed740a",
   "layout": 1,
   "base_installer_sha256": "2743072c8f5305a68a3f3d8bafc3e40ff492ea2a42cfba1f36f67a202f5dc9c3",
   "retained_executables": {
@@ -12,7 +12,7 @@
     "ZZNES/Support/Runtime/ZZFceux-ui": "d23c0601e0ba88a9bd343169e4338927d499b76722de65e9973b402bc123822d"
   },
   "player_policy": "Exact accepted 1.0.0 runtime executables; launcher/install paths changed.",
-  "release_tag": "v1.0.1-beta",
+  "release_tag": "v1.0.2-beta",
   "launcher_member": "ZZNES/ZZNES",
   "readme_member": "ZZNES/readme.txt"
 }

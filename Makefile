@@ -119,3 +119,9 @@ test-audio-early:
 .PHONY: test-battery
 test-battery:
 	$(PYTHON) scripts/test_battery.py
+
+.PHONY: test-launcher-work
+test-launcher-work:
+	mkdir -p .context/tests
+	$(CC) -O2 -Wall -Wextra -Werror -Wno-unused-function -Idevelopment/scalable-launcher-20261019/source -Idevelopment/optimisation-20261018/source -Idevelopment/borders-20261016/source tests/launcher_work.c -o .context/tests/launcher-work
+	.context/tests/launcher-work

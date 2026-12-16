@@ -1,0 +1,25 @@
+Original 60 searches: 292.831 ms (580455 matches)
+Cached 60 searches: 179.402 ms (580455 matches)
+PASS preview 96x84: 1038 draws vs 8064 for test pattern
+PASS preview 112x98: 1215 draws vs 10976 for test pattern
+PASS identical order, title/path matches, rename, replace and allocation fallback
+Original 60 searches: 244.889 ms (580455 matches)
+Cached 60 searches: 157.248 ms (580455 matches)
+PASS preview 96x84: 1038 draws vs 8064 for test pattern
+PASS preview 112x98: 1215 draws vs 10976 for test pattern
+PASS identical order, title/path matches, rename, replace and allocation fallback
+Original 60 searches: 248.568 ms (580455 matches)
+Cached 60 searches: 164.133 ms (580455 matches)
+PASS preview 96x84: 1038 draws vs 8064 for test pattern
+PASS preview 112x98: 1215 draws vs 10976 for test pattern
+PASS identical order, title/path matches, rename, replace and allocation fallback
+Original 60 searches: 240.161 ms (580455 matches)
+Cached 60 searches: 154.801 ms (580455 matches)
+PASS preview 96x84: 1038 draws vs 8064 for test pattern
+PASS preview 112x98: 1215 draws vs 10976 for test pattern
+PASS identical order, title/path matches, rename, replace and allocation fallback
+Original 60 searches: 243.054 ms (580455 matches)
+Cached 60 searches: 157.513 ms (580455 matches)
+PASS preview 96x84: 1038 draws vs 8064 for test pattern
+PASS preview 112x98: 1215 draws vs 10976 for test pattern
+PASS identical order, title/path matches, rename, replace and allocation fallback

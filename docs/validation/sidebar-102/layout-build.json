@@ -1,0 +1,8 @@
+{
+  "image": "docker.io/amigadev/crosstools@sha256:93ca1a47903b61873f6638881b44f9f2d6086a39f1b9b916a26faff3a8ea4d3d",
+  "files": {
+    "ZZNES": "1906066cb99a0bc6fede41e6fde09540a50b94f7395b5c2861509976c5ed740a",
+    "ZZOrganize": "62e9ecba448e69f9e99e45e0d2688194621582e66e32a283609f82524d9a616d",
+    "ZZDocIcons": "3b3545475df6eba00ecd163811bea9a627efe3f6135665a3b7885101a680dcad"
+  }
+}

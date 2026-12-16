@@ -1,6 +1,10 @@
 # ZZNES interface
 
-## Games
+![ZZNES 1.0.2 on Workbench](screenshots/sidebar-102.png)
+
+See the [current guide](current-guide.md) for the sidebar and controls. The screenshots below show the previous layout.
+
+## Games (earlier version)
 
 ![Games](screenshots/interface.png)
 
